@@ -286,6 +286,36 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
   border:1px dashed #cbd5e1;line-height:1.65}
 .vfy{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:2px;color:#a85c0a;
   background:#fdf3e3;border:1px solid #f0d5b0;cursor:help;line-height:1.65}
+
+/* ---- 突出底色：蓝=能力/工具，绿=财务场景/产出 ---- */
+mark.hl{background:none;color:inherit;padding:0;border-radius:2px;
+  box-decoration-break:clone;-webkit-box-decoration-break:clone;
+  transition:background .25s,color .25s,box-shadow .25s;}
+mark.hl-d{background:#e8f0fe;color:#1d4ed8;box-shadow:inset 0 -1px 0 #c7d9fb;}
+mark.hl-f{background:#dcf3e4;color:#166534;box-shadow:inset 0 -1px 0 #b7e1c4;}
+.on .cdesc mark.hl-d,.on .fp mark.hl-f{padding:0 2px}
+
+/* 侧栏开关 */
+.hlToggle{
+  display:flex;align-items:center;gap:10px;width:calc(100% - 20px);min-height:46px;
+  margin:var(--space-md) 10px 0;padding:8px 11px;
+  background:var(--color-card);border:1px solid var(--color-border);border-radius:3px;
+  cursor:pointer;color:var(--color-foreground);font-size:12.5px;font-weight:700;text-align:left;
+  transition:background .2s,border-color .2s;
+}
+.hlToggle:hover{background:var(--color-muted)}
+.hlToggle svg{width:17px;height:17px;flex:none;stroke:var(--color-primary);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hlToggle .t{margin-left:auto;font-size:11px;font-weight:700;color:var(--color-secondary);
+  border:1px solid var(--color-border);border-radius:2px;padding:1px 6px}
+.hlToggle[aria-pressed="true"]{background:#eff6ff;border-color:#93c5fd;color:var(--color-accent)}
+.hlToggle[aria-pressed="true"] svg{stroke:var(--color-accent)}
+.hlToggle[aria-pressed="true"] .t{color:var(--color-accent);border-color:#93c5fd;background:#fff}
+.legend{
+  display:none;margin:7px 10px 0;font-size:11px;color:var(--color-secondary);line-height:1.7;
+}
+.legend.on{display:block}
+.legend b{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:3px;vertical-align:middle}
+.legend .d{background:#c7d9fb} .legend .f{background:#b7e1c4}
 .empty{text-align:center;padding:64px 20px;color:var(--color-secondary)}
 .empty b{display:block;font-size:15px;color:var(--color-foreground);margin-bottom:4px}
 
@@ -392,6 +422,12 @@ footer.mainfoot a:hover{text-decoration:underline}
       <div id="cats" role="radiogroup" aria-label="领域，单选"></div>
     </div>
   </div>
+
+  <button class="hlToggle" id="hlToggle" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4"/><path d="M4 20h4L20 8a2.1 2.1 0 0 0-3-3L5 17v3z"/><path d="M13 7l4 4"/></svg>
+    <span>突出底色</span><span class="t" id="hlState">关</span>
+  </button>
+  <div class="legend" id="hlLegend"><div><b class="d"></b>说明 · 能力 / 工具</div><div><b class="f"></b>用途 · 财务场景 / 产出</div></div>
 
   <div class="sfoot">
     <div>数据源：PDF 榜单快照<br>星数为原文口径</div>
@@ -2117,7 +2153,7 @@ const COLOR = {
 const SCENE_C = ["#475569","#2563EB","#0f766e","#b45309","#7c3aed","#9d174d","#0369a1","#475569"];
 
 const $ = s => document.querySelector(s);
-const state = { q:"", tiers:new Set(), cat:"", sort:"rel" };
+const state = { q:"", tiers:new Set(), cat:"", sort:"rel", hl:false };
 
 const SCENE_PATHS = [
   '<path d="M12 3v18"/><path d="M5 7h14"/><path d="M7 12h10"/><path d="M9 17h6"/>',
@@ -2206,6 +2242,48 @@ function starVal(s){
   if(m[2] && m[2].toLowerCase()==="m") v*=1e6;
   return v;
 }
+/* ---- 关键词表：说明=能力/工具（蓝），用途=财务场景/产出（绿） ---- */
+const HL_D = [
+  "PPTX","PowerPoint","PPT","HTML","PDF","CSV","Excel","DuckDB","dbt","AI","SEO","GEO","CRO",
+  "MCP","MP4","Claude","Codex","Remotion","Slides","Agent","Prompt","Analytics","Campaign",
+  "演示文稿","工作流","图表","动画","模板","布局","配色","字幕","文案","可编辑","可视化",
+  "深度研究","市场分析","财务报告","交易","期权","估值","风险检查","策略审查","信息图",
+  "research","review","revise","finalize","Markdown","Discovery","PRD","Roadmap","User Story",
+  "Startup","VC","Whisper","转录","Landing Page","3D","组件","字体","视觉方向","社媒",
+  "实验系统","选题","分镜","视频","口播","用户访谈","框架","长期","监控","结构化"
+];
+const HL_F = [
+  "P&L","ROI","KPI","A/B","PPTX","HTML","CSV","PDF",
+  "预算评审","预算答辩","经营分析会","经营分析","经营例会","董事会","管理层汇报","汇报",
+  "月报","季度","预算","费用管控","费用","定价","毛利","立项","投委会","估值",
+  "差异分析","口径","管理报表","报表","现金流","收入","成本","降本","税务","债务",
+  "敏感性分析","假设","资本开支","竞品","归因","对账","稽核","审计","复盘","决策",
+  "财务同事","财务材料","材料","财务BP","财务","业务方","管理层",
+  "研究","长期价值","前沿","战略","框架","产品","用户","需求","文献","证据",
+  "视频","培训","会议","管理报表","口径","版本","成本","价值"
+];
+const reEscape = x => x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function buildRe(words){
+  // 长词优先；ASCII 词加边界，避免把 Skills 里的 Skill 高亮
+  const alts = words.slice().sort((a,b)=>b.length-a.length).map(w=>{
+    const e = reEscape(w);
+    return /^[A-Za-z0-9]/.test(w) && /[A-Za-z0-9]$/.test(w) ? "\\b"+e+"\\b" : e;
+  });
+  return new RegExp("("+alts.join("|")+")","gi");
+}
+const RE_D = buildRe(HL_D), RE_F = buildRe(HL_F);
+function mark(text, re, cls){
+  if(!state.hl) return esc(text);
+  let out="", last=0, m;
+  re.lastIndex=0;
+  while((m=re.exec(text))){
+    out += esc(text.slice(last,m.index));
+    out += `<mark class="hl ${cls}">${esc(m[0])}</mark>`;
+    last = m.index + m[0].length;
+  }
+  return out + esc(text.slice(last));
+}
+
 const TOrder = {S:0,A:1,B:2};
 function sortList(a,b){
   if(state.sort==="star"){
@@ -2246,8 +2324,8 @@ function render(){
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg></a></h3>
         <span class="star">★ ${esc(d.stars)}</span>
       </div>
-      <p class="cdesc">${esc(d.desc)}</p>
-      <div class="fp"><b>财务BP 用途</b>${esc(d.fp)}</div>
+      <p class="cdesc">${mark(d.desc, RE_D, "hl-d")}</p>
+      <div class="fp"><b>财务BP 用途</b>${mark(d.fp, RE_F, "hl-f")}</div>
       <div class="cfoot">
         <span class="badge b-${d.tier.toLowerCase()}">${TIERS[d.tier].label}</span>
         <span class="catp"><span class="dot" style="background:${c}"></span>${CATS[d.cat].name}</span>
@@ -2262,6 +2340,17 @@ function render(){
 }
 document.getElementById("build").textContent = BUILD;
 render();
+
+/* 突出底色开关 */
+$("#hlToggle").onclick = ()=>{
+  state.hl = !state.hl;
+  const btn = $("#hlToggle");
+  btn.setAttribute("aria-pressed", state.hl?"true":"false");
+  $("#hlState").textContent = state.hl?"开":"关";
+  $("#hlLegend").classList.toggle("on", state.hl);
+  document.body.classList.toggle("on", state.hl);
+  render();
+};
 
 /* mobile filter panel */
 const ft = $("#filterToggle");
