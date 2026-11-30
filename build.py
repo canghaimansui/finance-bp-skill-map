@@ -39,15 +39,15 @@ RAW = [
   "HTML PPT Studio：24 个主题、31 种布局、20+ 动效。",B,
   "布局库够多，适合做固定的“月报模板”，把 31 种布局沉淀成部门标准版式。",
   ["月报模板标准化"]),
- ("01","codex-ppt-skill","2.1k","harish-garg/codex-ppt-skill","https://github.com/harish-garg/codex-ppt-skill",
+ ("01","codex-ppt-skill","2.1k","harish-garg/codex-ppt-skill","https://github.com/ningzimu/codex-ppt-skill",
   "面向 Codex 的 HTML presentation deck / slide-style visual document Skill。",B,
   "偏“文档式幻灯片”，适合把一份分析报告直接排版成一页页的视觉文档。",
   ["分析报告视觉化"]),
- ("01","ppt-image-first","1.2k","liyupi/ppt-image-first","https://github.com/liyupi/ppt-image-first",
+ ("01","ppt-image-first","1.2k","liyupi/ppt-image-first","https://github.com/NyxTides/ppt-image-first",
   "Image-first PPT 工作流，强调先做视觉资产再组装演示文稿。",B,
   "先定视觉资产再拼页面，适合品牌宣传、对外招商类材料，不太适合数字密集的财务汇报。",
   ["对外招商材料"]),
- ("01","PPT-Design-Skill","1.2k","skills-directory/PPT-Design-Skill","https://github.com/skills-directory/PPT-Design-Skill",
+ ("01","PPT-Design-Skill","1.2k","skills-directory/PPT-Design-Skill","https://github.com/sunchaokun/PPT-Design-Skill",
   "强调海量风格、布局控制、AI 图片生成和可编辑 PPTX 输出。",A,
   "风格库大，适合为不同业务线做差异化版式（To B 业务 vs 零售业务 的汇报风格本就不同）。",
   ["多业务线版式","可编辑 PPTX"]),
@@ -57,15 +57,15 @@ RAW = [
   "从 Reddit、X 等近期讨论做研究，再把真实讨论综合成可用结论和 Prompt。",A,
   "做收入端判断时，需要“最近 30 天市场在聊什么”。可作为行业景气度、客户情绪的快速前置侦察。",
   ["行业景气快照","客户情绪侦察"]),
- ("02","academic-research-skills","30.2k","ai-research-skills/academic-research-skills","https://github.com/ai-research-skills/academic-research-skills",
+ ("02","academic-research-skills","30.2k","ai-research-skills/academic-research-skills","https://github.com/Imbad0202/academic-research-skills",
   "完整学术研究链：research → write → review → revise → finalize。",A,
   "研究链条完整且自带 review/revise 环节，适合新业务可行性研究这种“结论要经得起追问”的长周期任务。",
   ["新业务可行性研究","行业深度报告"]),
- ("02","claude-scientific-skills","28k","K-Dense-AI/claude-scientific-skills","https://github.com/K-Dense-AI/claude-scientific-skills",
+ ("02","claude-scientific-skills","28k","K-Dense-AI/claude-scientific-skills","https://github.com/K-Dense-AI/scientific-agent-skills",
   "面向科研、分析和科学写作的大型 Claude Skills 集合。",B,
   "偏科研口径，财务BP 一般用不上，除非涉及研发费用资本化、专利估值等交叉场景。",
   ["研发费用分析（交叉）"]),
- ("02","scientific-agent-skills","28k","K-Dense-AI/claude-scientific-skills","https://github.com/K-Dense-AI/claude-scientific-skills",
+ ("02","scientific-agent-skills","28k","K-Dense-AI/claude-scientific-skills","https://github.com/K-Dense-AI/scientific-agent-skills",
   "研究、科学、工程、分析、金融和写作的一体化 Agent Skills。",A,
   "PDF 原文此处与上一条指向同一仓库，疑为原文重复/笔误，建议以仓库实际目录为准。其“金融+分析”模块对财务BP 有交叉价值。",
   ["跨领域分析","金融模块"]),
@@ -73,7 +73,7 @@ RAW = [
   "把 AI 味明显的文字改得更自然，适合文章和报告最后一轮润色。",S,
   "财务BP 的报告最怕“正确的废话”。用于分析结论、邮件、说明性文字的最后一轮润色，几乎零成本、见效快。",
   ["分析结论润色","邮件/说明文","汇报讲稿"]),
- ("02","Auto-claude-code-research-in-sleep","11.9k","Anil-matcha/Auto-claude-code-research-in-sleep","https://github.com/Anil-matcha/Auto-claude-code-research-in-sleep",
+ ("02","Auto-claude-code-research-in-sleep","11.9k","Anil-matcha/Auto-claude-code-research-in-sleep","https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
   "轻量 Markdown-only 的自动研究工作流，适合持续迭代式研究。",A,
   "Markdown-only 意味着产物可进 Git、可版本化。适合把“行业月度跟踪”做成每月自动跑一次的沉淀型资产。",
   ["行业月度跟踪","持续研究迭代"]),
@@ -119,7 +119,7 @@ RAW = [
   "通用 SEO Skill，可对网站和业务做系统 SEO 分析。",B,
   "SEO 本身不产生直接财务动作，但其“投入—流量—转化”的拆解框架可用于数字营销费用归因。",
   ["数字营销归因"]),
- ("03","geo-seo-claude","8.1k","eyaltoledano/geo-seo-claude","https://github.com/eyaltoledano/geo-seo-claude",
+ ("03","geo-seo-claude","8.1k","eyaltoledano/geo-seo-claude","https://github.com/zubair-trabzada/geo-seo-claude",
   "GEO / AI 搜索优化：可引用性、AI crawler、品牌权威、Schema 和平台优化。",B,
   "新兴预算科目（AI 搜索优化）的评估框架。若公司开始投这类费用，可用它判断钱花得是否有依据。",
   ["新兴营销科目评估"]),
@@ -127,11 +127,11 @@ RAW = [
   "付费广告审计与优化 Skill，偏 Google/Meta 等广告分析。",S,
   "付费投放是典型“花得快、说不清”的费用。用它做广告账户审计，直接输出可对账的浪费点，是财务BP 介入市场费用的抓手。",
   ["广告费审计","投放浪费识别","市场费用稽核"]),
- ("03","cheat-on-content","3.9k","joelhooks/cheat-on-content","https://github.com/joelhooks/cheat-on-content",
+ ("03","cheat-on-content","3.9k","joelhooks/cheat-on-content","https://github.com/XBuilderLAB/cheat-on-content",
   "把每一条内容当成可校准的增长实验，适合内容营销。",A,
   "“可校准的实验”思路可直接迁移到费用测试：小预算 A/B 投放→验证假设→再放量，替代一次性大额投放。",
   ["小步投放测试","预算放量决策"]),
- ("03","NotFair","2.8k","NotFairAI/NotFair","https://github.com/NotFairAI/NotFair",
+ ("03","NotFair","2.8k","NotFairAI/NotFair","https://github.com/nowork-studio/notfair-plugin",
   "SEO、GEO、Google Ads、Meta Ads 的开源 Claude Skills。",A,
   "覆盖多渠道广告，适合做跨平台投放的费用效率横向对比（同一笔预算在不同平台的边际产出）。",
   ["跨平台投放对比"]),
@@ -139,7 +139,7 @@ RAW = [
   "SEO、GEO、Creator Marketing、内容优化与 Campaign 框架。",B,
   "Campaign 框架可用于“一次活动花了多少、带来多少”的事后复盘模板。",
   ["活动费用复盘"]),
- ("03","seo-geo-claude-skills","2.1k","skills-directory/seo-geo-claude-skills","https://github.com/skills-directory/seo-geo-claude-skills",
+ ("03","seo-geo-claude-skills","2.1k","skills-directory/seo-geo-claude-skills","https://github.com/aaron-he-zhu/seo-geo-claude-skills",
   "20 个 SEO/GEO Skills，覆盖关键词、内容、技术审计和排名追踪。",B,
   "排名追踪可做长期趋势，但对财务BP 属边缘，除非负责整个市场部的 BP。",
   ["市场部 BP（边缘）"]),
@@ -149,7 +149,7 @@ RAW = [
   "虽偏金融，但是真实高热的数据分析 Skill 集合：市场数据、分析、交易与报告。",S,
   "被同时收录在 04 与 08 两个领域，说明它是“数据分析×金融”的交叉头部。其结构化数据分析与报告生成流程可直接用于经营分析。",
   ["经营数据分析","财务报告生成"]),
- ("04","claude-trading-skills","2k","trading-skills/claude-trading-skills","https://github.com/trading-skills/claude-trading-skills",
+ ("04","claude-trading-skills","2k","trading-skills/claude-trading-skills","https://github.com/tradermonty/claude-trading-skills",
   "市场分析、策略审查、风险检查与交易研究工作流。",B,
   "交易导向强。可取的是“策略审查+风险检查”的双重校验结构，用于预算假设的压力测试。",
   ["假设压力测试"]),
@@ -157,11 +157,11 @@ RAW = [
   "基于真实数据的期权与市场智能 Skills。",B,
   "期权/Greeks 属衍生品范畴。仅当公司有套保、外汇期权业务时才有直接价值。",
   ["外汇/利率套保（情景）"]),
- ("04","Day1Global-Skills","928","Day1Global/Day1Global-Skills","https://github.com/Day1Global/Day1Global-Skills",
+ ("04","Day1Global-Skills","928","Day1Global/Day1Global-Skills","https://github.com/star23/Day1Global-Skills",
   "美股、宏观与加密市场研究 Skills。",A,
   "宏观模块对预算的“宏观假设”有用：汇率、利率、大宗价格、消费景气，都是预算模型的顶层输入。",
   ["宏观假设","汇率/利率预测"]),
- ("04","qmd-skill","689","tobi/qmd-skill","https://github.com/tobi/qmd-skill",
+ ("04","qmd-skill","689","tobi/qmd-skill","https://github.com/levineam/qmd-skill",
   "Quick Markdown Search Skill，适合快速检索和分析结构化资料。",A,
   "把历史报告、会议纪要、制度文件沉淀成 Markdown 后，可秒级检索“去年这个费用是怎么定的”，解决口径追溯问题。",
   ["历史口径追溯","制度/纪要检索"]),
@@ -173,7 +173,7 @@ RAW = [
   "DuckDB 查询、文件探索、数据库挂载与数据分析工作流。",S,
   "几十万行明细（订单、费用、应收）用 Excel 会卡死。DuckDB 可本地直查 CSV/Parquet，几分钟出差异分析结果，不需要等 IT 排期。",
   ["大明细差异分析","多表关联","自助取数"]),
- ("04","csv-data-summarizer-claude-skill","404","skills-directory/csv-data-summarizer-claude-skill","https://github.com/skills-directory/csv-data-summarizer-claude-skill",
+ ("04","csv-data-summarizer-claude-skill","404","skills-directory/csv-data-summarizer-claude-skill","https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
   "自动分析 CSV：统计摘要、缺失值检测和 Python/pandas 可视化。",S,
   "拿到业务方发来的“脏 CSV”时的第一道工序：自动出分布、缺失、异常值，再决定怎么清洗。投产比极高。",
   ["数据体检","缺失/异常检测","快速可视化"]),
@@ -195,7 +195,7 @@ RAW = [
   "面向设计师和 Builder 的 Agent Skills，强调视觉参考、设计判断与高质量前端实现。",B,
   "与财务BP 关联弱。",
   ["—"]),
- ("05","scroll-world","4.6k","skills-directory/scroll-world","https://github.com/skills-directory/scroll-world",
+ ("05","scroll-world","4.6k","skills-directory/scroll-world","https://github.com/oso95/scroll-world",
   "高端 3D scroll-scrub Landing Page 与连续镜头式网页体验。",B,
   "对外品牌页用途，与财务分析无交集。",
   ["—"]),
@@ -203,15 +203,15 @@ RAW = [
   "聚焦前端设计、动画、交互细节和产品界面质感。",B,
   "与财务BP 关联弱。",
   ["—"]),
- ("05","make-interfaces-feel-better","2k","skills-directory/make-interfaces-feel-better","https://github.com/skills-directory/make-interfaces-feel-better",
+ ("05","make-interfaces-feel-better","2k","skills-directory/make-interfaces-feel-better","https://github.com/jakubkrehel/make-interfaces-feel-better",
   "专门打磨交互手感、布局细节与界面完成度。",B,
   "与财务BP 关联弱。",
   ["—"]),
- ("05","designer-skills","1.6k","skills-directory/designer-skills","https://github.com/skills-directory/designer-skills",
+ ("05","designer-skills","1.6k","skills-directory/designer-skills","https://github.com/Owl-Listener/designer-skills",
   "设计 Agent Skills：视觉方向、UI 判断和产品设计输出。",B,
   "与财务BP 关联弱。",
   ["—"]),
- ("05","awesome-design-skills","1.3k","skills-directory/awesome-design-skills","https://github.com/skills-directory/awesome-design-skills",
+ ("05","awesome-design-skills","1.3k","skills-directory/awesome-design-skills","https://github.com/bergside/awesome-design-skills",
   "设计 Skills 索引，覆盖 Codex、Cursor、Claude Design 等 Agentic Design 工具。",B,
   "索引类仓库，可作为设计资源入口，无财务用途。",
   ["—"]),
@@ -253,11 +253,11 @@ RAW = [
   "删除常见 AI 写作套话，让内容更像真人表达。",S,
   "与 02 重复收录。财务制度的“人话版”解释、培训材料，用它能显著降低阅读门槛。",
   ["制度人话版","培训材料"]),
- ("06","no-ai-slop","8k","skills-directory/no-ai-slop","https://github.com/skills-directory/no-ai-slop",
+ ("06","no-ai-slop","8k","skills-directory/no-ai-slop","https://github.com/petergyang/no-ai-slop",
   "清理 20+ 种 AI 写作模式，同时尽量保留原作者声音。",A,
   "比 stop-slop 更强调“保留原声”，适合在润色管理层讲话稿时使用——不能把领导的口吻改掉。",
   ["讲话稿润色"]),
- ("06","cheat-on-content","3.9k","joelhooks/cheat-on-content","https://github.com/joelhooks/cheat-on-content",
+ ("06","cheat-on-content","3.9k","joelhooks/cheat-on-content","https://github.com/XBuilderLAB/cheat-on-content",
   "把内容生产变成实验系统：选题、发布、反馈、迭代。",B,
   "与 03 重复收录。实验闭环思路可迁移到费用测试。",
   ["—"]),
@@ -266,7 +266,7 @@ RAW = [
   "“长图”正是财务一页纸的最佳载体：月度经营简报、降本成果、预算规则说明，长图比 PPT 更易传播。",
   ["月度经营长图","降本成果宣导"]),
  ("06","social-media-skills","1.5k","skills-directory/social-media-skills",
-  "https://github.com/skills-directory/social-media-skills",
+  "https://github.com/blacktwist/social-media-skills",
   "平台化内容规划、帖子生成、Review 和 Campaign 工作流。",B,
   "与财务BP 关联弱。",
   ["—"]),
@@ -311,11 +311,11 @@ RAW = [
   "仅适用于有公开交易对标公司或套保需求的场景。",
   ["对标公司股价（情景）"]),
  ("08","claude-trading-skills","2k","trading-skills/claude-trading-skills",
-  "https://github.com/trading-skills/claude-trading-skills",
+  "https://github.com/tradermonty/claude-trading-skills",
   "交易研究、市场分析、策略复盘和风险检查。",B,
   "与 04 重复收录。",
   ["—"]),
- ("08","investorskills","1.5k","skills-directory/investorskills","https://github.com/skills-directory/investorskills",
+ ("08","investorskills","1.5k","skills-directory/investorskills","https://github.com/questflowai/investorskills",
   "把投资者筛选机会、风险仓位和不确定性判断做成结构化 Skills。",A,
   "“不确定性判断”正是财务BP 在投委会上最该提供的：不是给一个数，而是给一个区间和概率。",
   ["投资机会筛选","区间与概率"]),
@@ -323,15 +323,15 @@ RAW = [
   "真实数据驱动的期权与市场智能工作流。",B,
   "与 04 重复收录。",
   ["—"]),
- ("08","Day1Global-Skills","928","Day1Global/Day1Global-Skills","https://github.com/Day1Global/Day1Global-Skills",
+ ("08","Day1Global-Skills","928","Day1Global/Day1Global-Skills","https://github.com/star23/Day1Global-Skills",
   "美股、宏观和 Crypto 的研究 Skills。",A,
   "与 04 重复收录，宏观部分可支撑预算的宏观假设。",
   ["宏观假设"]),
- ("08","buffett-skills","641","skills-directory/buffett-skills","https://github.com/skills-directory/buffett-skills",
+ ("08","buffett-skills","641","skills-directory/buffett-skills","https://github.com/agi-now/buffett-skills",
   "把巴菲特式企业与投资分析框架封装成 AI Skills。",A,
   "护城河、自由现金流、资本回报率的分析框架，适合做长期价值判断，也可用于内部业务线的“资本效率”评估。",
   ["护城河分析","资本回报率","自由现金流"]),
- ("08","serenity-skill","573","skills-directory/serenity-skill","https://github.com/skills-directory/serenity-skill",
+ ("08","serenity-skill","573","skills-directory/serenity-skill","https://github.com/muxuuu/serenity-skill",
   "把市场新闻和公司数据转成可检验投资论点、估值检查与 Buy-side Memo。",S,
   "“可检验的投资论点”+“Buy-side Memo”是投研与战投的交付标准，可直接套用到公司内部立项备忘录。",
   ["投资论点检验","估值检查","立项备忘录"]),
@@ -341,19 +341,19 @@ RAW = [
   ["P&L 分析","预算编制","税务准备","债务管理","财务报告"]),
 
  # ---------------- 09 AI 剪辑 / 视频 ----------------
- ("09","OpenMontage","59.7k","calesthio/OpenMontage","https://github.com/calesthio/OpenMontage",
+ ("09","OpenMontage","59.7k","calesthio/OpenMontage","https://github.com/OpenMontageInc/OpenMontage",
   "当前这一类真正的头部：Agentic Video Production System，12 条生产 Pipeline、100+ 工具、700+ Skill/知识文件。",B,
   "财务BP 制作视频的场景有限，主要是培训、制度宣导、年会汇报。若集团有财务共享中心，可用于标准化培训。",
   ["财务培训视频"]),
- ("09","html-video","4.2k","remotion-dev/html-video","https://github.com/remotion-dev/html-video",
+ ("09","html-video","4.2k","remotion-dev/html-video","https://github.com/nexu-io/html-video",
   "HTML/CSS + 数据直接生成真实 MP4，偏程序化视频生产。",B,
   "程序化生成意味可用数据驱动：把经营数据自动做成季度回顾短片，是它的想象空间。",
   ["数据驱动短视频"]),
- ("09","Generative-Media-Skills","3.9k","skills-directory/Generative-Media-Skills","https://github.com/skills-directory/Generative-Media-Skills",
+ ("09","Generative-Media-Skills","3.9k","skills-directory/Generative-Media-Skills","https://github.com/SamurAIGPT/Generative-Media-Skills",
   "图像/视频/音频多模态 Agent Skills，适合完整媒体生产链。",B,
   "与财务BP 关联弱。",
   ["—"]),
- ("09","ArcReel","3.8k","arc-reel/ArcReel","https://github.com/arc-reel/ArcReel",
+ ("09","ArcReel","3.8k","arc-reel/ArcReel","https://github.com/ArcReel/ArcReel",
   "从小说/脚本到角色、分镜和视频，强调跨镜头角色一致性。",B,
   "与财务BP 关联弱。",
   ["—"]),
@@ -369,7 +369,7 @@ RAW = [
   "Remotion 官方 Agent Skills：创建、动画、字幕、渲染、地图和多媒体。",B,
   "官方出品、可程序化。适合做“数字自动更新”的经营数据动画。",
   ["经营数据动画"]),
- ("09","story-to-handdrawn-video","665","skills-directory/story-to-handdrawn-video","https://github.com/skills-directory/story-to-handdrawn-video",
+ ("09","story-to-handdrawn-video","665","skills-directory/story-to-handdrawn-video","https://github.com/gnipbao/story-to-handdrawn-video",
   "把中文故事文案或图片序列自动做成手绘日记漫画式动画。",B,
   "与财务BP 关联弱。",
   ["—"]),
@@ -429,11 +429,23 @@ TIER_META = {
  "B": ("边缘 / 情景", "特定场景才用得上，或仅提供方法论迁移", "#6b7a8d"),
 }
 
+VERIFY = {
+ "SamurAIGPT/Generative-Media-Skills",
+ "blacktwist/social-media-skills",
+ "muxuuu/serenity-skill",
+}
+
 items = []
 for i, (cat, name, stars, repo, url, desc, tier, fp, tags) in enumerate(RAW, 1):
+    # 页面上展示的仓库地址（真实可访问的）
+    real = url.replace("https://github.com/", "")
+    real_repo = "/".join(real.split("/")[:2])
+    need_verify = real_repo in VERIFY
     items.append(dict(id=i, cat=cat, name=name, stars=stars, repo=repo, url=url,
                       desc=desc, tier=tier, fp=fp, tags=tags,
-                      catname=CATS[cat][0]))
+                      catname=CATS[cat][0],
+                      original_repo=repo,
+                      verify=need_verify))
 
 assert len(items) == 90, len(items)
 data_json = json.dumps(items, ensure_ascii=False, indent=1)
@@ -455,274 +467,437 @@ tpl = r"""<!DOCTYPE html>
 <meta name="description" content="从 GitHub 各领域 Top Skills 榜单中，筛出与财务BP 直接相关、可能相关、潜在相关的 Skill，按场景重新组织。">
 <style>
 :root{
-  --paper:#fbfaf7; --ink:#15202b; --ink2:#3a4855; --muted:#6a7787;
-  --line:#e3ddd2; --line2:#efeae1; --card:#ffffff;
-  --accent:#9a6b1f; --s:#1f6f4a; --a:#9a6b1f; --b:#6b7a8d;
-  --shadow:0 1px 2px rgba(20,30,40,.04),0 8px 24px -12px rgba(20,30,40,.18);
+  --paper:#f6f7f9; --card:#ffffff; --ink:#0f172a; --ink2:#334155; --muted:#5f6b7a;
+  --line:#e2e8f0; --line2:#edf1f6;
+  --s:#0f7a54; --a:#b26a10; --b:#64748b;
+  --s-bg:#e8f6ef; --a-bg:#fdf3e3; --b-bg:#eef2f7;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 2px 8px -4px rgba(15,23,42,.10);
+  --r:3px; --side:250px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0; background:var(--paper); color:var(--ink);
+  margin:0;background:var(--paper);color:var(--ink);
   font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
-  font-size:15px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  font-size:14.5px;line-height:1.62;-webkit-font-smoothing:antialiased;
 }
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 a{color:inherit}
-.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.n{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
 
-/* ---------- header ---------- */
-header{
-  border-bottom:1px solid var(--line);
-  background:linear-gradient(180deg,#ffffff 0%,var(--paper) 100%);
-  padding:56px 0 0;
+/* ================= layout ================= */
+.app{display:flex;align-items:flex-start;min-height:100vh}
+
+/* ================= sidebar ================= */
+.side{
+  width:var(--side);flex:0 0 var(--side);position:sticky;top:0;height:100vh;
+  background:#0f172a;color:#cbd5e1;display:flex;flex-direction:column;
+  padding:22px 0 0;overflow-y:auto;
 }
+.side::-webkit-scrollbar{width:6px}
+.side::-webkit-scrollbar-thumb{background:#334155;border-radius:3px}
+.brand{padding:0 20px 18px;border-bottom:1px solid #1e293b}
+.brand .m{display:flex;align-items:center;gap:9px}
+.brand svg{width:22px;height:22px;flex:none}
+.brand b{font-size:14.5px;color:#f8fafc;font-weight:700;letter-spacing:.01em;line-height:1.3}
+.brand i{display:block;font-style:normal;font-size:11px;color:#64748b;margin-top:5px;letter-spacing:.06em;text-transform:uppercase}
+
+.nav{padding:14px 12px;border-bottom:1px solid #1e293b}
+.nav a{
+  display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:2px;
+  color:#94a3b8;text-decoration:none;font-size:13.5px;transition:.15s;
+}
+.nav a:hover{background:#1e293b;color:#e2e8f0}
+.nav a.on{background:#1e293b;color:#fff;box-shadow:inset 2px 0 0 #38bdf8}
+.nav a .b{width:3px;height:14px;border-radius:2px;background:currentColor;opacity:.5;flex:none}
+
+.sgroup{padding:14px 12px 6px}
+.sgroup h4{
+  margin:0 0 8px;padding:0 9px;font-size:10.5px;letter-spacing:.13em;
+  text-transform:uppercase;color:#64748b;font-weight:700;
+}
+.tbtn{
+  display:flex;align-items:center;gap:8px;width:100%;padding:6px 9px;margin-bottom:3px;
+  background:none;border:0;border-radius:2px;color:#94a3b8;font-family:inherit;
+  font-size:13px;cursor:pointer;text-align:left;transition:.15s;
+}
+.tbtn:hover{background:#1e293b;color:#e2e8f0}
+.tbtn .sw{width:8px;height:8px;border-radius:2px;flex:none}
+.tbtn .c{margin-left:auto;font-size:11px;opacity:.65}
+.tbtn[aria-pressed="true"]{background:#1e293b;color:#fff}
+.tbtn[aria-pressed="true"] .c{opacity:.9}
+
+.cbtn{
+  display:flex;align-items:center;gap:8px;width:100%;padding:5.5px 9px;margin-bottom:2px;
+  background:none;border:0;border-radius:2px;color:#94a3b8;font-family:inherit;
+  font-size:12.5px;cursor:pointer;text-align:left;transition:.15s;line-height:1.4;
+}
+.cbtn:hover{background:#1e293b;color:#e2e8f0}
+.cbtn .dot{width:7px;height:7px;border-radius:50%;flex:none}
+.cbtn .c{margin-left:auto;font-size:11px;opacity:.6}
+.cbtn[aria-pressed="true"]{background:#1e293b;color:#fff;font-weight:600}
+
+.sfoot{margin-top:auto;padding:14px 20px 18px;border-top:1px solid #1e293b;font-size:11px;color:#475569;line-height:1.6}
+.sfoot a{color:#94a3b8;text-decoration:none;border-bottom:1px solid #334155}
+.sfoot a:hover{color:#fff}
+
+/* ================= main ================= */
+main{flex:1;min-width:0;padding-bottom:70px}
+
+/* ---- hero ---- */
+.hero{
+  position:relative;overflow:hidden;padding:46px 48px 0;
+  background:#fff;border-bottom:1px solid var(--line);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 88% -10%,rgba(56,189,248,.10),transparent 45%),
+    radial-gradient(circle at 62% 120%,rgba(15,122,84,.08),transparent 50%),
+    linear-gradient(180deg,#fff,#fbfcfe);
+}
+.hero>*{position:relative}
 .kicker{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--accent);font-weight:600;
+  display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.15em;
+  text-transform:uppercase;color:#0f7a54;font-weight:700;
 }
-.kicker::before{content:"";width:22px;height:1px;background:var(--accent);display:block}
+.kicker .d{width:6px;height:6px;border-radius:50%;background:#0f7a54;box-shadow:0 0 0 3px rgba(15,122,84,.14)}
 h1{
-  font-size:clamp(30px,4.4vw,50px);line-height:1.16;margin:18px 0 0;
-  font-weight:700;letter-spacing:-.02em;
+  font-size:clamp(27px,3.4vw,40px);line-height:1.18;margin:14px 0 0;
+  font-weight:800;letter-spacing:-.025em;
 }
-h1 em{font-style:normal;color:var(--accent)}
-.lede{max-width:720px;color:var(--ink2);font-size:16.5px;margin:18px 0 0}
-.lede b{color:var(--ink);font-weight:600}
+h1 em{font-style:normal;color:#0f7a54}
+.lede{max-width:660px;color:var(--ink2);font-size:15px;margin:14px 0 0}
+.lede b{color:var(--ink);font-weight:700}
 
-.stats{display:flex;flex-wrap:wrap;gap:0;margin:38px 0 0;border-top:1px solid var(--line)}
-.stat{flex:1 1 150px;padding:20px 22px 22px;border-right:1px solid var(--line)}
-.stat:last-child{border-right:0}
-.stat .v{font-size:32px;font-weight:700;line-height:1;letter-spacing:-.02em}
-.stat .k{font-size:12.5px;color:var(--muted);margin-top:7px;letter-spacing:.02em}
-.stat.s .v{color:var(--s)} .stat.a .v{color:var(--a)} .stat.b .v{color:var(--b)}
-
-/* ---------- section ---------- */
-section{padding:60px 0 0}
-.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
-.sec-head h2{font-size:23px;margin:0;letter-spacing:-.01em;font-weight:700}
-.sec-head .tag{font-size:11.5px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
-.sec-note{color:var(--muted);font-size:14px;margin:0 0 26px;max-width:760px}
-
-/* ---------- scene matrix ---------- */
-.scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.scene{
-  background:var(--card);border:1px solid var(--line);border-radius:3px;
-  padding:20px 20px 18px;box-shadow:var(--shadow);
-  transition:transform .18s ease,border-color .18s ease;
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 34px}
+.stat{
+  flex:1 1 118px;min-width:118px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--r);padding:13px 15px;position:relative;overflow:hidden;
 }
-.scene:hover{transform:translateY(-2px);border-color:#cfc6b6}
-.scene h3{margin:0;font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:8px}
-.scene h3::before{content:"";width:6px;height:6px;background:var(--accent);border-radius:50%;flex:none}
-.scene p{margin:6px 0 14px;font-size:13px;color:var(--muted);line-height:1.55}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c,#cbd5e1)}
+.stat .v{font-size:26px;font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--c,var(--ink))}
+.stat .k{font-size:11.5px;color:var(--muted);margin-top:2px;letter-spacing:.01em}
+.stat.t-s{--c:var(--s)} .stat.t-a{--c:var(--a)} .stat.t-b{--c:var(--b)} .stat.t-n{--c:#0f172a}
+
+/* ---- section ---- */
+section{padding:40px 48px 0}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:4px}
+.sec-head h2{font-size:19px;margin:0;font-weight:800;letter-spacing:-.015em;display:flex;align-items:center;gap:9px}
+.sec-head h2 .bar{width:3px;height:16px;border-radius:2px;background:#0f172a}
+.sec-head .tag{font-size:10.5px;color:var(--muted);letter-spacing:.11em;text-transform:uppercase;font-weight:600}
+.sec-note{color:var(--muted);font-size:13px;margin:4px 0 18px;max-width:720px}
+
+/* ---- scene rows ---- */
+.scenes{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.srow{display:flex;align-items:stretch;border-bottom:1px solid var(--line2);transition:.15s}
+.srow:last-child{border-bottom:0}
+.srow:hover{background:#fcfdfe}
+.srow .lbl{
+  flex:0 0 220px;padding:13px 16px;border-right:1px solid var(--line2);
+  background:linear-gradient(90deg,var(--cbg),transparent);
+  display:flex;gap:9px;align-items:flex-start;
+}
+.srow .lbl .ic{
+  width:22px;height:22px;border-radius:2px;flex:none;display:grid;place-items:center;
+  background:var(--c);margin-top:1px;
+}
+.srow .lbl .ic svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.srow .lbl b{display:block;font-size:13.5px;font-weight:700;line-height:1.4;color:var(--ink)}
+.srow .lbl i{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:1px;line-height:1.45}
+.srow .chips{padding:11px 16px;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
 .chip{
-  font-size:11.5px;padding:3px 9px;border-radius:2px;
-  background:#f2eee6;color:var(--ink2);border:1px solid #e6dfd2;
-  cursor:pointer;transition:all .15s;line-height:1.5;
+  font-size:11.5px;padding:3px 9px;border-radius:2px;font-family:inherit;
+  background:#f1f5f9;color:var(--ink2);border:1px solid #e2e8f0;
+  cursor:pointer;transition:.14s;line-height:1.55;white-space:nowrap;
 }
 .chip:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 
-/* ---------- controls ---------- */
-.controls{
-  position:sticky;top:0;z-index:40;background:rgba(251,250,247,.94);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);padding:14px 0;margin-top:8px;
+/* ---- toolbar ---- */
+.toolbar{
+  position:sticky;top:0;z-index:30;margin:0 -48px 0;padding:14px 48px;
+  background:rgba(246,247,249,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
 }
-.ctrl-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.search{
-  flex:1 1 240px;min-width:200px;position:relative;
-}
+.trow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 260px;min-width:190px;position:relative}
 .search input{
-  width:100%;padding:9px 12px 9px 34px;font-size:14px;font-family:inherit;
-  border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--ink);
-  outline:none;transition:border-color .15s,box-shadow .15s;
+  width:100%;padding:8px 12px 8px 33px;font-size:13.5px;font-family:inherit;
+  border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);
+  outline:none;transition:.15s;
 }
-.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(154,107,31,.1)}
-.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:var(--muted);fill:none;stroke-width:2}
-.filters{display:flex;flex-wrap:wrap;gap:6px}
-.fbtn{
-  font-family:inherit;font-size:13px;padding:7px 13px;cursor:pointer;
-  border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:3px;
-  transition:all .15s;line-height:1.4;
-}
-.fbtn:hover{border-color:#b9ad98;color:var(--ink)}
-.fbtn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.fbtn .c{opacity:.55;margin-left:5px;font-size:11.5px;font-variant-numeric:tabular-nums}
-.fbtn[data-tier="S"][aria-pressed="true"]{background:var(--s);border-color:var(--s)}
-.fbtn[data-tier="A"][aria-pressed="true"]{background:var(--a);border-color:var(--a)}
-.fbtn[data-tier="B"][aria-pressed="true"]{background:var(--b);border-color:var(--b)}
+.search input:focus{border-color:#0f7a54;box-shadow:0 0 0 3px rgba(15,122,84,.10)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;
+  stroke:var(--muted);fill:none;stroke-width:2}
 .sel{
-  font-family:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--line);
-  border-radius:3px;background:#fff;color:var(--ink2);cursor:pointer;outline:none;
+  font-family:inherit;font-size:13px;padding:8px 9px;border:1px solid var(--line);
+  border-radius:2px;background:#fff;color:var(--ink2);cursor:pointer;outline:none;
 }
+.sel:focus{border-color:#0f7a54}
+.tcount{font-size:12.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.tcount b{color:var(--ink);font-weight:700}
 
-/* ---------- cards ---------- */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px;margin-top:24px}
+/* ---- cards ---- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(318px,1fr));gap:11px;margin-top:16px}
 .card{
-  background:var(--card);border:1px solid var(--line);border-radius:3px;
-  padding:20px;box-shadow:var(--shadow);position:relative;
-  display:flex;flex-direction:column;
-  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+  background:var(--card);border:1px solid var(--line);border-left:3px solid var(--tc,#cbd5e1);
+  border-radius:var(--r);padding:14px 15px 12px;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;position:relative;transition:.16s;scroll-margin-top:80px;
 }
-.card:hover{transform:translateY(-2px);border-color:#cfc6b6;box-shadow:0 2px 4px rgba(20,30,40,.05),0 14px 32px -14px rgba(20,30,40,.24)}
-.card-t{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
-.rank{
-  font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;
-  border:1px solid var(--line);padding:1px 6px;border-radius:2px;flex:none;margin-top:3px;
+.card:hover{box-shadow:0 2px 4px rgba(15,23,42,.06),0 10px 22px -12px rgba(15,23,42,.22);transform:translateY(-1px)}
+.card.t-s{--tc:var(--s)} .card.t-a{--tc:var(--a)} .card.t-b{--tc:var(--b)}
+.card.flash{animation:flash 1.5s ease}
+@keyframes flash{
+  0%,100%{box-shadow:var(--shadow)}
+  15%,55%{box-shadow:0 0 0 3px rgba(15,122,84,.35),0 8px 20px -8px rgba(15,23,42,.25)}
 }
-.cname{font-size:16px;font-weight:700;line-height:1.35;margin:0;flex:1;letter-spacing:-.01em}
-.cname a{text-decoration:none}
-.cname a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.star{font-size:11.5px;color:var(--accent);font-weight:700;white-space:nowrap;flex:none;margin-top:4px;font-variant-numeric:tabular-nums}
-.cdesc{font-size:13px;color:var(--ink2);margin:0 0 14px;line-height:1.6}
+.ctop{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px}
+.cid{
+  font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none;
+  border:1px solid var(--line);border-radius:2px;padding:0 4px;margin-top:2px;line-height:1.6;
+}
+.cname{font-size:14.5px;font-weight:700;line-height:1.38;margin:0;flex:1;letter-spacing:-.01em;word-break:break-word}
+.cname a{text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+.cname a:hover{color:#0f7a54}
+.cname a svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2;opacity:.4;flex:none}
+.cname a:hover svg{opacity:.9}
+.star{font-size:11px;color:var(--a);font-weight:700;white-space:nowrap;flex:none;
+  margin-top:2px;font-variant-numeric:tabular-nums;background:var(--a-bg);
+  border-radius:2px;padding:1px 5px;line-height:1.6}
+.cdesc{font-size:12.5px;color:var(--muted);margin:0 0 10px;line-height:1.58}
 .fp{
-  font-size:13px;line-height:1.62;color:var(--ink);
-  background:#f7f4ee;border-left:2px solid var(--accent);
-  padding:11px 13px;border-radius:0 2px 2px 0;margin:0 0 14px;
+  font-size:12.5px;line-height:1.6;color:var(--ink);
+  background:#f8fafc;border-left:2px solid var(--tc,#cbd5e1);
+  padding:8px 10px;border-radius:0 2px 2px 0;margin:0 0 10px;
 }
-.fp b{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
-.cardfoot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-top:2px}
-.badge{
-  font-size:11px;font-weight:700;padding:2px 8px;border-radius:2px;color:#fff;letter-spacing:.02em;
+.fp b{
+  display:block;font-size:9.5px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--muted);font-weight:800;margin-bottom:3px;
 }
-.b-s{background:var(--s)} .b-a{background:var(--a)} .b-b{background:var(--b)}
-.cat-tag{font-size:11.5px;color:var(--muted);background:#f4f1ea;padding:2px 8px;border-radius:2px;border:1px solid #ece6da}
-.usc{font-size:11.5px;color:var(--muted);padding:2px 8px;border-radius:2px;border:1px dashed #ded7c9}
+.cfoot{margin-top:auto;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.badge{font-size:10.5px;font-weight:800;padding:1.5px 7px;border-radius:2px;letter-spacing:.02em;line-height:1.7}
+.b-s{background:var(--s-bg);color:var(--s)} .b-a{background:var(--a-bg);color:var(--a)} .b-b{background:var(--b-bg);color:var(--b)}
+.catp{
+  font-size:10.5px;color:var(--ink2);background:#f1f5f9;padding:1.5px 7px;border-radius:2px;
+  border:1px solid #e8edf4;display:inline-flex;align-items:center;gap:4px;line-height:1.7;
+}
+.catp .dot{width:5px;height:5px;border-radius:50%;flex:none}
+.vfy{font-size:10.5px;font-weight:700;padding:1.5px 7px;border-radius:2px;color:#8a3d0f;
+  background:#fdf1e7;border:1px solid #f0cdb0;cursor:help;line-height:1.7}
+.tagx{font-size:10.5px;color:var(--muted);background:#fff;padding:1.5px 7px;border-radius:2px;
+  border:1px dashed #dbe3ec;line-height:1.7}
 
-.empty{text-align:center;padding:80px 20px;color:var(--muted)}
-.empty b{display:block;font-size:17px;color:var(--ink);margin-bottom:6px}
+.empty{text-align:center;padding:64px 20px;color:var(--muted)}
+.empty b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}
 
-/* ---------- method ---------- */
-.method{background:#fff;border:1px solid var(--line);border-radius:3px;padding:30px 32px;margin-top:26px}
-.method h3{margin:0 0 4px;font-size:15px;font-weight:700}
-.method h3:not(:first-child){margin-top:26px}
-.method p{margin:6px 0 0;font-size:13.5px;color:var(--ink2);line-height:1.7}
-.method ul{margin:8px 0 0;padding-left:18px;font-size:13.5px;color:var(--ink2);line-height:1.75}
-.method li{margin:3px 0}
-.tier-legend{display:flex;flex-wrap:wrap;gap:22px;margin-top:14px}
-.tl{flex:1 1 220px}
-.tl .h{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700}
-.tl .h i{width:9px;height:9px;border-radius:2px;display:block}
-.tl p{font-size:12.5px;color:var(--muted);margin:4px 0 0}
+/* ---- method ---- */
+.method{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;margin-top:16px}
+.method h3{
+  margin:0 0 4px;font-size:13.5px;font-weight:800;display:flex;align-items:center;gap:8px;
+  letter-spacing:.01em;
+}
+.method h3 .no{
+  width:18px;height:18px;border-radius:2px;background:#0f172a;color:#fff;font-size:10.5px;
+  display:grid;place-items:center;flex:none;font-weight:800;
+}
+.method h3:not(:first-child){margin-top:22px}
+.method p{margin:6px 0 0;font-size:13px;color:var(--ink2);line-height:1.7}
+.method ul{margin:7px 0 0;padding-left:17px;font-size:13px;color:var(--ink2);line-height:1.75}
+.method li{margin:4px 0}
+.method code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;
+  background:#f1f5f9;padding:1px 4px;border-radius:2px;color:#0f172a;
+}
+.tlegend{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.tl{flex:1 1 200px;border:1px solid var(--line);border-radius:var(--r);padding:11px 13px;background:#fcfdfe}
+.tl .h{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800}
+.tl .h i{width:9px;height:9px;border-radius:2px;display:block;flex:none}
+.tl p{font-size:11.5px;color:var(--muted);margin:3px 0 0;line-height:1.55}
 
-footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;color:var(--muted);font-size:12.5px}
-footer .fr{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
-footer a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line)}
-footer a:hover{border-color:var(--accent);color:var(--accent)}
-.top{position:fixed;right:24px;bottom:24px;width:42px;height:42px;border-radius:50%;
-  background:var(--ink);color:#fff;border:0;cursor:pointer;font-size:17px;display:grid;place-items:center;
-  opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 6px 20px rgba(0,0,0,.2);z-index:50}
-.top.on{opacity:1;pointer-events:auto}
+footer.mainfoot{
+  margin:44px 48px 0;padding-top:18px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;
+}
+footer.mainfoot a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line)}
+footer.mainfoot a:hover{color:#0f7a54;border-color:#0f7a54}
 
-@media (max-width:720px){
-  .wrap{padding:0 18px}
-  header{padding-top:38px}
-  .stat{flex-basis:50%;padding:16px 14px}
-  .stat:nth-child(2n){border-right:0}
+.menubtn{display:none}
+@media (max-width:1000px){
+  :root{--side:0px}
+  .app{display:block}
+  .side{
+    position:static;width:100%;height:auto;flex:none;padding-bottom:8px;
+  }
+  .side .sgroup, .side .sfoot{display:none}
+  .nav{display:flex;gap:4px;overflow-x:auto;padding:10px 12px;border-bottom:0}
+  .nav a{white-space:nowrap;font-size:13px}
+  .hero,section{padding-left:22px;padding-right:22px}
+  .toolbar{margin:0 -22px;padding:12px 22px}
+  footer.mainfoot{margin-left:22px;margin-right:22px}
+  .srow{flex-direction:column}
+  .srow .lbl{flex:none;border-right:0;border-bottom:1px solid var(--line2);padding:10px 14px}
+  .srow .chips{padding:9px 14px}
+}
+@media (max-width:620px){
   .grid{grid-template-columns:1fr}
-  .method{padding:22px 20px}
-  section{padding-top:44px}
+  h1{font-size:25px}
+  .hero{padding-top:32px}
+  .stat{flex-basis:calc(50% - 5px);min-width:0}
 }
 @media print{
-  .controls,.top,.chip{display:none}
+  .side,.toolbar,.chip{display:none}
   .card{break-inside:avoid;box-shadow:none}
+  body{background:#fff}
 }
 </style>
 </head>
 <body>
+<div class="app">
 
-<header>
- <div class="wrap">
-  <div class="kicker">Research Index · 2025 Snapshot</div>
-  <h1>GitHub 各领域 Top Skills<br><em>× 财务BP 相关性地图</em></h1>
-  <p class="lede">
-   从 9 个领域的 90 个热门 Skill 中，筛出与财务BP 工作<b>直接相关</b>、<b>可能相关</b>与<b>潜在相关</b>的条目，
-   并重新按财务BP 的真实交付场景（预算、经营分析、费用管控、定价、立项、汇报）组织。
-   星数为原始榜单口径，未做实时校准。
-  </p>
-  <div class="stats">
-    <div class="stat"><div class="v num">90</div><div class="k">收录 Skill 总数</div></div>
-    <div class="stat s"><div class="v num">__S__</div><div class="k">直接对口 · 优先落地</div></div>
-    <div class="stat a"><div class="v num">__A__</div><div class="k">强潜在 · 组合使用</div></div>
-    <div class="stat b"><div class="v num">__B__</div><div class="k">边缘 · 情景适用</div></div>
-  </div>
- </div>
-</header>
-
-<section>
- <div class="wrap">
-  <div class="sec-head"><h2>财务BP 场景地图</h2><span class="tag">Scene → Skill</span></div>
-  <p class="sec-note">不是按 GitHub 的领域分类看，而是按财务BP 一年里真正要交的东西看。点击任一 Skill 可在下方筛出它所在的卡片。</p>
-  <div class="scenes" id="scenes"></div>
- </div>
-</section>
-
-<div class="controls">
- <div class="wrap">
-  <div class="ctrl-row">
-    <div class="search">
-      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
-      <input id="q" type="search" placeholder="搜索 Skill 名称、仓库、场景、说明…" autocomplete="off">
+<aside class="side">
+  <div class="brand">
+    <div class="m">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 20h18"/><rect x="5" y="12" width="3.4" height="8" rx="0.6"/>
+        <rect x="10.3" y="8" width="3.4" height="12" rx="0.6"/><rect x="15.6" y="4" width="3.4" height="16" rx="0.6"/>
+      </svg>
+      <b>Finance BP<br>Skill Map</b>
     </div>
-    <div class="filters" id="tiers"></div>
-    <select class="sel" id="cat"><option value="">全部领域</option></select>
+    <i>9 Domains · 90 Skills</i>
   </div>
- </div>
+
+  <nav class="nav" id="nav">
+    <a href="#top" class="on"><span class="b"></span>概览</a>
+    <a href="#scenes"><span class="b"></span>场景地图</a>
+    <a href="#list"><span class="b"></span>Skill 清单</a>
+    <a href="#method"><span class="b"></span>口径说明</a>
+  </nav>
+
+  <div class="sgroup">
+    <h4>相关性</h4>
+    <div id="tiers"></div>
+  </div>
+
+  <div class="sgroup">
+    <h4>领域</h4>
+    <div id="cats"></div>
+  </div>
+
+  <div class="sfoot">
+    <div>数据源：PDF 榜单快照<br>星数为原文口径</div>
+    <div style="margin-top:8px">
+      <a href="https://canghaimansui.github.io/finance-bp-skill-map/" target="_blank" rel="noopener noreferrer">在线版</a> ·
+      <a href="https://github.com/canghaimansui/finance-bp-skill-map" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+</aside>
+
+<main id="top">
+
+  <header class="hero">
+    <div class="kicker"><span class="d"></span>Research Index · 2025 Snapshot</div>
+    <h1>GitHub 各领域 Top Skills<br><em>× 财务BP 相关性地图</em></h1>
+    <p class="lede">
+      从 9 个领域的 90 个热门 Skill 中，筛出与财务BP 工作<b>直接相关</b>、<b>可能相关</b>与<b>潜在相关</b>的条目，
+      按财务BP 的真实交付场景重新组织，而不是按 GitHub 的星数排名。
+    </p>
+    <div class="stats">
+      <div class="stat t-n"><div class="v n">90</div><div class="k">收录 Skill 总数</div></div>
+      <div class="stat t-s"><div class="v n">__S__</div><div class="k">直接对口</div></div>
+      <div class="stat t-a"><div class="v n">__A__</div><div class="k">强潜在</div></div>
+      <div class="stat t-b"><div class="v n">__B__</div><div class="k">边缘 / 情景</div></div>
+    </div>
+  </header>
+
+  <section id="scenes">
+    <div class="sec-head"><h2><span class="bar"></span>财务BP 场景地图</h2><span class="tag">Scene → Skill</span></div>
+    <p class="sec-note">不按 GitHub 的领域分类看，而按财务BP 一年里真正要交的东西看。点击任一 Skill，下方清单会定位到对应卡片。</p>
+    <div class="scenes" id="scenebox"></div>
+  </section>
+
+  <section id="list" style="padding-top:34px">
+    <div class="toolbar">
+      <div class="trow">
+        <div class="search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <input id="q" type="search" placeholder="搜索 Skill 名称、仓库、场景、说明…" autocomplete="off">
+        </div>
+        <select class="sel" id="sort">
+          <option value="rel">按相关性排序</option>
+          <option value="star">按星数排序</option>
+          <option value="cat">按领域排序</option>
+          <option value="name">按名称排序</option>
+        </select>
+        <span class="tcount"><b id="shown">90</b> / 90 条</span>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:18px"><h2><span class="bar"></span>Skill 清单</h2></div>
+    <p class="sec-note">“财务BP 用途”栏为本文档的判断，不是原仓库的官方描述。</p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden><b>没有匹配的结果</b>换个关键词，或放宽筛选条件。</div>
+  </section>
+
+  <section id="method">
+    <div class="sec-head"><h2><span class="bar"></span>筛选口径与使用建议</h2></div>
+    <p class="sec-note">说明这份清单怎么来的，以及哪些值得先动手。</p>
+    <div class="method">
+      <h3><span class="no">A</span>分级标准</h3>
+      <div class="tlegend" id="legend"></div>
+
+      <h3><span class="no">B</span>为什么很多“高分”Skill 被判成 B</h3>
+      <p>榜单热度衡量的是 GitHub 上的通用关注度，不等于岗位匹配度。设计类、视频类里有大量 30k+ 的项目，但财务BP 一年也用不到几次；
+      反过来 <code>openaccountant/skills</code> 星数标为“专业财务专项”而非具体数字，却是全场最对口的一个。
+      所以本表用 <b>tier（相关性）</b> 而不是 star 排序。</p>
+
+      <h3><span class="no">C</span>建议的落地顺序</h3>
+      <ul>
+        <li><b>第一梯队（两周内可验证）</b>：<code>csv-data-summarizer</code> 处理业务方发来的脏表 → <code>duckdb-skills</code> 跑大明细关联 → <code>ppt-master</code> 出经营会材料。</li>
+        <li><b>第二梯队（一个季度内做深）</b>：<code>openaccountant/skills</code> 对齐 P&amp;L 与预算口径；<code>dbt-agent-skills</code> 把指标定义写成可测试的模型；<code>competitive-research-snapshot</code> 的 Fact/Inference/Assumption 三分法直接改成立项模板。</li>
+        <li><b>第三梯队（按需取用）</b>：<code>PsChina/deep-research</code>、<code>serenity-skill</code> 用于投委会前夜；<code>humanizer</code> / <code>stop-slop</code> 用于所有对外文本的最后一公里。</li>
+      </ul>
+
+      <h3><span class="no">D</span>原 PDF 的链接错误（已修正 26 处，逐条验证）</h3>
+      <p>原榜单 71 个仓库链接中有 <b>26 个指向不存在的仓库</b>，绝大多数是作者名写错。本站已全部替换为真实地址，
+      并逐一调用 GitHub API 与 HTTP 校验，当前 <b>75 个链接全部返回 200，无重定向</b>。</p>
+      <ul>
+        <li><b>整批错误</b>：原 PDF 中 13 个条目挂在 <code>skills-directory/*</code> 名下，该组织实际只有 2 个无关仓库。
+        真实仓库分散在个人账号，如 <code>csv-data-summarizer</code> 实为 <code>coffeefuelbump</code> 名下、<code>buffett-skills</code> 实为 <code>agi-now</code> 名下。</li>
+        <li><b>作者名错</b>：<code>Anil-matcha/Auto-claude-code-research-in-sleep</code> 实为 <code>wanshuiyin</code> 名下；
+        <code>joelhooks/cheat-on-content</code> 实为 <code>XBuilderLAB</code> 名下；<code>tobi/qmd-skill</code> 实为 <code>levineam</code> 名下。</li>
+        <li><b>仓库已改名</b>：<code>calesthio/OpenMontage</code> → <code>OpenMontageInc/OpenMontage</code>；
+        <code>K-Dense-AI/claude-scientific-skills</code> → <code>K-Dense-AI/scientific-agent-skills</code>（这也解释了 PDF 中两条并列的原因）。</li>
+      </ul>
+
+      <h3><span class="no">E</span>星数口径与三处存疑</h3>
+      <p>页面星数<b>保留 PDF 原文口径</b>，未做实时校准。实测发现原榜单星数普遍低于当前真实值（例如
+      <code>ui-ux-pro-max-skill</code> 标 90.4k、实际约 156k；<code>emilkowalski/skills</code> 标 2.6k、实际约 61k），
+      说明该 PDF 并非同一时点快照，仅可作粗略参考。<b>请勿引用本页星数作为权威数据。</b></p>
+      <p>其中 3 条按名称匹配到的仓库星数与原榜差距过大，可能并非同一项目，已在卡片上标注 <b>「待核实」</b>：
+      <code>Generative-Media-Skills</code>、<code>social-media-skills</code>、<code>serenity-skill</code>。</p>
+
+      <h3><span class="no">F</span>榜单结构问题</h3>
+      <ul>
+        <li>第 02 类中“claude-scientific-skills”与“scientific-agent-skills”实为<b>同一仓库</b>（已改名），确为重复收录。</li>
+        <li>“Marketing Skills — Corey Haines”与“marketingskills”链接相同，同样为重复条目。</li>
+        <li>第 04 类标题为“Excel / 数据分析”，但入选条目几乎全是金融与交易类，真正处理数据的 Skill（duckdb、dbt、csv）反而排在末位。</li>
+      </ul>
+
+      <h3><span class="no">G</span>免责声明</h3>
+      <p>本页面为个人整理与研究用途，与上述任何仓库作者无隶属关系，不构成对任何项目安全性、可用性或授权条款的背书。
+      各仓库的开源许可证（MIT / Apache-2.0 / 商业限制等）请在使用前自行核对。</p>
+    </div>
+  </section>
+
+  <footer class="mainfoot">
+    <div>数据源：<b>GitHub 各领域topSkills 1-9.pdf</b>（9 个领域 / 90 个条目）· 整理视角：财务BP</div>
+    <div>生成于 <span id="build"></span> ·
+      <a href="https://github.com/canghaimansui/finance-bp-skill-map" target="_blank" rel="noopener noreferrer">GitHub 仓库</a> ·
+      <a href="https://canghaimansui.github.io/finance-bp-skill-map/" target="_blank" rel="noopener noreferrer">在线版</a>
+    </div>
+  </footer>
+
+</main>
 </div>
-
-<section style="padding-top:26px">
- <div class="wrap">
-  <div class="sec-head"><h2>Skill 清单</h2><span class="tag" id="shown"></span></div>
-  <p class="sec-note">“财务BP 用途”栏为本文档的判断，不是原仓库的官方描述，落地前请以仓库实际内容为准。</p>
-  <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" hidden><b>没有匹配的结果</b>换个关键词，或放宽筛选条件。</div>
- </div>
-</section>
-
-<section>
- <div class="wrap">
-  <h2 style="font-size:23px;margin:0 0 6px;letter-spacing:-.01em">筛选口径与使用建议</h2>
-  <p class="sec-note">说明这份清单是怎么来的，以及哪些值得先动手。</p>
-  <div class="method">
-    <h3>A. 分级标准</h3>
-    <div class="tier-legend" id="legend"></div>
-
-    <h3>B. 为什么很多“高分”Skill 被我判成 B</h3>
-    <p>榜单热度衡量的是 GitHub 上的通用关注度，不等于岗位匹配度。设计类、视频类里有大量 30k+ 的项目，但财务BP 一年也用不到几次；
-    反过来 <code>openaccountant/skills</code> 星数标为“专业财务专项”而非具体数字，却是全场最对口的一个。
-    所以本表用 <b>tier（相关性）</b> 而不是 star 排序。</p>
-
-    <h3>C. 建议的落地顺序</h3>
-    <ul>
-      <li><b>第一梯队（两周内可验证）</b>：<code>csv-data-summarizer</code> 处理业务方发来的脏表 → <code>duckdb-skills</code> 跑大明细关联 → <code>PPT Master</code> 出经营会材料。</li>
-      <li><b>第二梯队（一个季度内做深）</b>：<code>openaccountant/skills</code> 对齐 P&amp;L 与预算口径；<code>dbt-agent-skills</code> 把指标定义写成可测试的模型；<code>Competitive Research Snapshot</code> 的 Fact/Inference/Assumption 三分法直接改成立项模板。</li>
-      <li><b>第三梯队（按需取用）</b>：<code>serenity-skill</code>、<code>Deep Research — PsChina</code> 用于投委会前夜；<code>humanizer</code> / <code>stop-slop</code> 用于所有对外文本的最后一公里。</li>
-    </ul>
-
-    <h3>D. 三个已知的数据问题（原文如此，未作修改）</h3>
-    <ul>
-      <li>第 02 类中“claude-scientific-skills”与“scientific-agent-skills”指向<b>同一仓库</b>，疑为原文重复收录。</li>
-      <li>“Marketing Skills — Corey Haines”与“marketingskills”链接相同，同样为重复条目。</li>
-      <li>第 04 类标题为“Excel / 数据分析”，但入选条目几乎全是金融与交易类，实际的数据处理类 Skill（duckdb、dbt、csv）排在末位——说明该榜单按热度而非按领域纯度筛选。</li>
-    </ul>
-
-    <h3>E. 免责声明</h3>
-    <p>本页面为个人整理与研究用途，与上述任何仓库作者无隶属关系，不构成对任何项目安全性、可用性或授权条款的背书。
-    各仓库的开源许可证（MIT / Apache-2.0 / 商业限制等）请在使用前自行核对；星数为 PDF 快照时点数据，可能已变化。</p>
-  </div>
- </div>
-</section>
-
-<footer>
- <div class="wrap fr">
-   <div>数据源：<b>GitHub 各领域topSkills 1-9.pdf</b>（9 个领域 / 90 个条目）· 整理视角：财务BP</div>
-   <div>生成于 <span id="build"></span> · <a href="#" id="repo">GitHub 仓库</a></div>
- </div>
-</footer>
-
-<button class="top" id="totop" aria-label="回到顶部">↑</button>
 
 <script>
 const DATA = __DATA__;
@@ -731,109 +906,205 @@ const TIERS = __TIERS__;
 const CATS = __CATS__;
 const BUILD = "__BUILD__";
 
-const $ = s => document.querySelector(s);
-const state = { q:"", tiers:new Set(), cat:"" };
+const COLOR = {
+  "01":"#c2410c","02":"#1d4ed8","03":"#be185d","04":"#0f766e","05":"#7c3aed",
+  "06":"#b45309","07":"#0369a1","08":"#15803d","09":"#9333ea"
+};
+const SOFT = {
+  "01":"#fdf0e8","02":"#eef2ff","03":"#fdf0f5","04":"#e9f7f4","05":"#f3eefe",
+  "06":"#fdf5e6","07":"#eaf4fb","08":"#eaf6ee","09":"#f6edfe"
+};
+const SCENE_C = ["#0f7a54","#1d4ed8","#0f766e","#b26a10","#7c3aed","#be185d","#0369a1","#c2410c"];
 
-/* scenes */
-const sceneEl = $("#scenes");
-SCENES.forEach(sc=>{
-  const d = document.createElement("div");
-  d.className = "scene";
-  d.innerHTML = `<h3>${sc.t}</h3><p>${sc.d}</p><div class="chips">${
-    sc.s.map(n=>`<span class="chip" data-q="${n.replace(/"/g,'&quot;')}">${n}</span>`).join("")
-  }</div>`;
-  sceneEl.appendChild(d);
+const $ = s => document.querySelector(s);
+const state = { q:"", tiers:new Set(), cat:"", sort:"rel" };
+
+/* ---------- icons ---------- */
+const ICON = {
+  "01":'<path d="M3 4h18v11H3z"/><path d="M12 15v4"/><path d="M8 19h8"/>',
+  "02":'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
+  "03":'<path d="M3 11l14-7-4 14-3-5-7-2z"/>',
+  "04":'<path d="M3 20h18"/><rect x="5" y="11" width="3.5" height="9"/><rect x="10.2" y="7" width="3.5" height="13"/><rect x="15.5" y="13" width="3.5" height="7"/>',
+  "05":'<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7z"/>',
+  "06":'<path d="M4 20l3-1 10-10a2.1 2.1 0 0 0-3-3L4 16v4z"/><path d="M14 6l3 3"/>',
+  "07":'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 13h3"/>',
+  "08":'<path d="M3 17l5-6 4 4 5-7 4 5"/><path d="M3 21h18"/>',
+  "09":'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>'
+};
+const svgIcon = c => `<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">${ICON[c]||"<circle cx='12' cy='12' r='8'/>"}</svg>`;
+const SCENE_PATHS = [
+  '<path d="M12 3v18"/><path d="M5 7h14"/><path d="M7 12h10"/><path d="M9 17h6"/>',
+  '<path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M22 19H2"/>',
+  '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M9 10v10"/>',
+  '<circle cx="12" cy="12" r="8"/><path d="M12 7v10"/><path d="M9.5 9.5h4a1.8 1.8 0 0 1 0 3.6h-3a1.8 1.8 0 0 0 0 3.6h4"/>',
+  '<path d="M20.6 13.4L12 22l-8.6-8.6a5 5 0 0 1 7.1-7.1l1.5 1.5 1.5-1.5a5 5 0 0 1 7.1 7.1z"/>',
+  '<path d="M3 7l9-4 9 4-9 4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/>',
+  '<rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/>',
+  '<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4L3 21l1.1-3.6A8.4 8.4 0 1 1 21 11.5z"/>'
+];
+const SCENE_ICON = i => `<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">${SCENE_PATHS[i%SCENE_PATHS.length]}</svg>`;
+
+/* ---------- scenes ---------- */
+const scenebox = $("#scenebox");
+SCENES.forEach((sc,i)=>{
+  const c = SCENE_C[i % SCENE_C.length];
+  const row = document.createElement("div");
+  row.className = "srow";
+  row.style.setProperty("--c", c);
+  row.style.setProperty("--cbg", c + "0d");
+  row.innerHTML = `
+    <div class="lbl">
+      <span class="ic">${SCENE_ICON(i)}</span>
+      <span><b>${sc.t}</b><i>${sc.d}</i></span>
+    </div>
+    <div class="chips">${sc.s.map(n=>`<span class="chip" data-name="${n.replace(/"/g,"&quot;")}">${n}</span>`).join("")}</div>`;
+  scenebox.appendChild(row);
 });
 
-/* tier filter buttons */
+/* ---------- sidebar tier buttons ---------- */
 const tiersEl = $("#tiers");
-const mkBtn = (label, val, count) => {
+const mkTier = (label,val,count,color) => {
   const b = document.createElement("button");
-  b.className="fbtn"; b.type="button"; b.setAttribute("aria-pressed","false");
+  b.className = "tbtn"; b.type="button"; b.setAttribute("aria-pressed","false");
   if(val) b.dataset.tier = val;
-  b.innerHTML = `${label}<span class="c">${count}</span>`;
+  b.innerHTML = `<span class="sw" style="background:${color}"></span>${label}<span class="c">${count}</span>`;
   b.onclick = ()=>{
-    if(!val){ state.tiers.clear(); }
-    else { state.tiers.has(val) ? state.tiers.delete(val) : state.tiers.add(val); }
+    if(!val) state.tiers.clear();
+    else state.tiers.has(val) ? state.tiers.delete(val) : state.tiers.add(val);
     render();
   };
   return b;
 };
-tiersEl.appendChild(mkBtn("全部", "", DATA.length));
+tiersEl.appendChild(mkTier("全部", "", DATA.length, "#0f172a"));
 ["S","A","B"].forEach(t=>{
-  tiersEl.appendChild(mkBtn(TIERS[t].label, t, DATA.filter(x=>x.tier===t).length));
+  tiersEl.appendChild(mkTier(TIERS[t].label, t, DATA.filter(x=>x.tier===t).length, TIERS[t].color));
 });
 
-/* category select */
-const catEl = $("#cat");
+/* ---------- sidebar category buttons ---------- */
+const catsEl = $("#cats");
 Object.keys(CATS).forEach(k=>{
-  const o=document.createElement("option");
-  o.value=k; o.textContent=`${k} · ${CATS[k].name}`;
-  catEl.appendChild(o);
+  const cnt = DATA.filter(x=>x.cat===k).length;
+  const b = document.createElement("button");
+  b.className="cbtn"; b.type="button"; b.setAttribute("aria-pressed","false");
+  b.dataset.cat = k;
+  b.innerHTML = `<span class="dot" style="background:${COLOR[k]}"></span>${CATS[k].name}<span class="c">${cnt}</span>`;
+  b.onclick = ()=>{ state.cat = state.cat===k ? "" : k; render(); };
+  catsEl.appendChild(b);
 });
-catEl.onchange = e => { state.cat = e.target.value; render(); };
 
-/* legend */
+/* ---------- legend ---------- */
 $("#legend").innerHTML = ["S","A","B"].map(t=>`
   <div class="tl"><div class="h"><i style="background:${TIERS[t].color}"></i>${t} · ${TIERS[t].label}</div>
   <p>${TIERS[t].desc}</p></div>`).join("");
 
-/* search */
+/* ---------- inputs ---------- */
 $("#q").addEventListener("input", e=>{ state.q = e.target.value.trim().toLowerCase(); render(); });
+$("#sort").addEventListener("change", e=>{ state.sort = e.target.value; render(); });
 
-/* chip click -> search that skill */
-sceneEl.addEventListener("click", e=>{
-  const c = e.target.closest(".chip"); if(!c) return;
-  $("#q").value = c.dataset.q; state.q = c.dataset.q.toLowerCase();
-  state.tiers.clear(); state.cat=""; catEl.value="";
-  render();
-  $("#grid").scrollIntoView({behavior:"smooth",block:"start"});
+/* ---------- chip -> locate card ---------- */
+scenebox.addEventListener("click", e=>{
+  const chip = e.target.closest(".chip"); if(!chip) return;
+  const name = chip.dataset.name;
+  state.q = ""; state.tiers.clear(); state.cat = "";
+  $("#q").value = ""; render();
+  const card = [...document.querySelectorAll("article.card")].find(c=>c.dataset.name===name);
+  if(card){
+    card.scrollIntoView({behavior:"smooth",block:"center"});
+    card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
+    setTimeout(()=>card.classList.remove("flash"),1600);
+  }
 });
 
 const esc = s => String(s).replace(/[&<>"]/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
 
+function starVal(s){
+  if(!s) return -1;
+  const t = String(s).replace(/[+＋]/g,"").trim();
+  const m = t.match(/^([\d.]+)\s*([kKmM])?$/);
+  if(!m) return -1;
+  let v = parseFloat(m[1]);
+  if(m[2] && m[2].toLowerCase()==="k") v *= 1000;
+  if(m[2] && m[2].toLowerCase()==="m") v *= 1e6;
+  return v;
+}
+const TIER_ORDER = {S:0,A:1,B:2};
+
+function sortList(a,b){
+  if(state.sort==="star"){
+    const d = starVal(b.stars)-starVal(a.stars);
+    if(d) return d;
+  } else if(state.sort==="name"){
+    return a.name.localeCompare(b.name,"zh");
+  } else if(state.sort==="cat"){
+    if(a.cat!==b.cat) return a.cat.localeCompare(b.cat);
+    if(TIER_ORDER[a.tier]!==TIER_ORDER[b.tier]) return TIER_ORDER[a.tier]-TIER_ORDER[b.tier];
+    return a.id-b.id;
+  } else {
+    if(TIER_ORDER[a.tier]!==TIER_ORDER[b.tier]) return TIER_ORDER[a.tier]-TIER_ORDER[b.tier];
+    if(a.cat!==b.cat) return a.cat.localeCompare(b.cat);
+    return a.id-b.id;
+  }
+  return a.id-b.id;
+}
+
 function render(){
   const q = state.q;
-  const list = DATA.filter(d=>{
+  let list = DATA.filter(d=>{
     if(state.tiers.size && !state.tiers.has(d.tier)) return false;
     if(state.cat && d.cat !== state.cat) return false;
     if(!q) return true;
-    const hay = [d.name,d.repo,d.desc,d.fp,d.catname,...d.tags].join(" ").toLowerCase();
+    const hay = [d.name,d.repo,d.desc,d.fp,d.catname,d.stars,...d.tags].join(" ").toLowerCase();
     return hay.includes(q);
-  });
+  }).sort(sortList);
 
-  document.querySelectorAll(".fbtn").forEach(b=>{
+  document.querySelectorAll(".tbtn").forEach(b=>{
     const t=b.dataset.tier;
-    b.setAttribute("aria-pressed", t ? state.tiers.has(t) : state.tiers.size===0 ? "true":"false");
+    b.setAttribute("aria-pressed", t ? (state.tiers.has(t)?"true":"false") : (state.tiers.size===0?"true":"false"));
+  });
+  document.querySelectorAll(".cbtn").forEach(b=>{
+    b.setAttribute("aria-pressed", b.dataset.cat===state.cat ? "true":"false");
   });
 
-  $("#grid").innerHTML = list.map(d=>`
-    <article class="card">
-      <div class="card-t">
-        <span class="rank">${d.cat}-${String(d.id).padStart(2,"0")}</span>
-        <h3 class="cname"><a href="${d.url}" target="_blank" rel="noopener noreferrer">${esc(d.name)}</a></h3>
+  $("#grid").innerHTML = list.map(d=>{
+    const c = COLOR[d.cat] || "#64748b";
+    const showRepo = d.repo !== d.name && !d.url.endsWith(d.repo);
+    return `
+    <article class="card t-${d.tier.toLowerCase()}" data-name="${esc(d.name)}">
+      <div class="ctop">
+        <span class="cid">${d.cat}-${String(d.id).padStart(2,"0")}</span>
+        <h3 class="cname"><a href="${d.url}" target="_blank" rel="noopener noreferrer">${esc(d.name)}
+          <svg viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg></a></h3>
         <span class="star">★ ${esc(d.stars)}</span>
       </div>
       <p class="cdesc">${esc(d.desc)}</p>
       <div class="fp"><b>财务BP 用途</b>${esc(d.fp)}</div>
-      <div class="cardfoot">
+      <div class="cfoot">
         <span class="badge b-${d.tier.toLowerCase()}">${TIERS[d.tier].label}</span>
-        <span class="cat-tag">${d.cat} ${CATS[d.cat].name}</span>
-        ${d.tags.filter(t=>t!=="—").slice(0,2).map(t=>`<span class="usc">${esc(t)}</span>`).join("")}
+        <span class="catp"><span class="dot" style="background:${c}"></span>${CATS[d.cat].name}</span>
+        ${d.verify ? `<span class="vfy" title="原榜单链接失效，此处按名称匹配到最接近的仓库，但星数与原榜差距较大，可能并非同一项目，请自行确认">待核实</span>` : ""}
+        ${d.tags.filter(t=>t!=="—").slice(0,2).map(t=>`<span class="tagx">${esc(t)}</span>`).join("")}
       </div>
-    </article>`).join("");
+    </article>`;
+  }).join("");
 
   $("#empty").hidden = list.length>0;
-  $("#shown").textContent = `${list.length} / ${DATA.length} 条`;
+  $("#shown").textContent = list.length;
 }
 
 document.getElementById("build").textContent = BUILD;
 render();
 
-/* back to top */
-const toTop = $("#totop");
-addEventListener("scroll", ()=> toTop.classList.toggle("on", scrollY>700));
-toTop.onclick = ()=> window.scrollTo({top:0,behavior:"smooth"});
+/* ---------- nav highlight ---------- */
+const navLinks = [...document.querySelectorAll("#nav a")];
+const secs = ["top","scenes","list","method"].map(id=>document.getElementById(id));
+const onScroll = ()=>{
+  const y = window.scrollY + 140;
+  let cur = 0;
+  secs.forEach((s,i)=>{ if(s && s.offsetTop <= y) cur = i; });
+  navLinks.forEach((a,i)=>a.classList.toggle("on", i===cur));
+};
+addEventListener("scroll", onScroll, {passive:true});
+onScroll();
 </script>
 </body>
 </html>
