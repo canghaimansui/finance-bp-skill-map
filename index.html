@@ -418,9 +418,9 @@ footer.mainfoot a:hover{text-decoration:underline}
   <div class="hlWrap">
     <button class="hlToggle" id="hlToggle" type="button" aria-pressed="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4"/><path d="M4 20h4L20 8a2.1 2.1 0 0 0-3-3L5 17v3z"/><path d="M13 7l4 4"/></svg>
-      <span>突出底色</span><span class="t" id="hlState">关</span>
+      <span>关键词突出</span><span class="t" id="hlState">底色 - 关闭</span>
     </button>
-    <div class="hlNote">开启后给关键词加底色，扫一眼就知道每个 Skill 是干什么的。</div>
+    <div class="hlNote">开启后给关键词加底色，扫一眼就知道每个 Skill 是干什么的。<b style="color:#c2410c">强烈建议开启</b></div>
     <div class="legend" id="hlLegend">
       <div><b class="d"></b>说明 · 能力 / 工具</div>
       <div><b class="f"></b>用途 · 财务场景 / 产出</div>
@@ -2360,7 +2360,7 @@ $("#hlToggle").onclick = ()=>{
   state.hl = !state.hl;
   const btn = $("#hlToggle");
   btn.setAttribute("aria-pressed", state.hl?"true":"false");
-  $("#hlState").textContent = state.hl?"开":"关";
+  $("#hlState").textContent = state.hl?"底色 - 开启":"底色 - 关闭";
   $("#hlLegend").classList.toggle("on", state.hl);
   document.body.classList.toggle("on", state.hl);
   render();
