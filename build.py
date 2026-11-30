@@ -528,18 +528,22 @@ button,input,select{font-family:inherit}
 /* ---------- sidebar ---------- */
 .side{
   width:var(--side);flex:0 0 var(--side);position:sticky;top:0;height:100vh;
-  background:var(--color-card);border-right:1px solid var(--color-border);
-  display:flex;flex-direction:column;padding:var(--space-lg) 0 0;overflow-y:auto;
+  background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%);
+  border-right:1px solid var(--color-border);
+  display:flex;flex-direction:column;padding:0 0 var(--space-md);overflow-y:auto;
 }
 .side::-webkit-scrollbar{width:6px}
 .side::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:3px}
-.brand{padding:0 var(--space-lg) var(--space-lg);border-bottom:1px solid var(--color-border)}
+.brand{
+  padding:var(--space-lg);background:#1e293b;color:#f8fafc;
+  border-bottom:3px solid var(--color-accent);
+}
 .brand .m{display:flex;align-items:center;gap:10px}
-.brand svg{width:25px;height:25px;flex:none;color:var(--color-primary)}
+.brand svg{width:25px;height:25px;flex:none;color:#60a5fa}
 .brand b{font-size:14.5px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
-.brand i{display:block;font-style:normal;font-size:11px;color:var(--color-secondary);margin-top:5px;letter-spacing:.05em}
+.brand i{display:block;font-style:normal;font-size:11px;color:#94a3b8;margin-top:5px;letter-spacing:.05em}
 
-.nav{padding:var(--space-md) var(--space-sm);border-bottom:1px solid var(--color-border)}
+.nav{padding:var(--space-md) var(--space-sm);background:var(--color-card);border-bottom:1px solid var(--color-border)}
 .nav a{
   display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;border-radius:2px;
   color:var(--color-secondary);text-decoration:none;font-size:13.5px;transition:background .2s,color .2s;
@@ -548,22 +552,71 @@ button,input,select{font-family:inherit}
 .nav a.on{background:#eff6ff;color:var(--color-accent);font-weight:700;box-shadow:inset 2px 0 0 var(--color-accent)}
 .nav a .bar{width:3px;height:14px;border-radius:2px;background:currentColor;opacity:.45;flex:none}
 
-.sgroup{padding:var(--space-md) var(--space-sm) 4px}
+.sgroup{
+  padding:var(--space-md) var(--space-sm) var(--space-md);
+  border-top:1px solid var(--color-border);border-left:3px solid var(--zone,#cbd5e1);
+  background:var(--zone-bg,transparent);
+}
+.sgroup.z-tier{--zone:#2563eb;--zone-bg:linear-gradient(135deg,#eff6ff 0%,rgba(239,246,255,0) 70%)}
+.sgroup.z-cat {--zone:#0f766e;--zone-bg:linear-gradient(135deg,#ecfdf5 0%,rgba(236,253,245,0) 70%)}
+.sgroup .hd{display:flex;align-items:center;justify-content:space-between;padding:0 10px;margin-bottom:9px}
 .sgroup h4{
-  margin:0 0 7px;padding:0 10px;font-size:10.5px;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--color-secondary);font-weight:700;
+  margin:0;font-size:11px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--color-foreground);font-weight:700;
 }
-.tbtn,.cbtn{
-  display:flex;align-items:center;gap:9px;width:100%;min-height:34px;padding:5px 10px;
-  margin-bottom:2px;background:none;border:0;border-radius:2px;cursor:pointer;
-  color:var(--color-secondary);font-size:12.5px;text-align:left;transition:background .18s,color .18s;
+.sgroup .hint{
+  font-size:10px;font-weight:700;color:var(--zone,#2563eb);
+  background:var(--color-card);border:1px solid var(--zone,#2563eb);border-radius:2px;padding:1px 6px;letter-spacing:0;
 }
-.tbtn:hover,.cbtn:hover{background:var(--color-muted);color:var(--color-foreground)}
-.tbtn[aria-pressed="true"],.cbtn[aria-pressed="true"]{background:#eff6ff;color:var(--color-accent);font-weight:700}
-.tbtn .sw{width:9px;height:9px;border-radius:2px;flex:none}
-.cbtn .dot{width:8px;height:8px;border-radius:50%;flex:none}
-.tbtn .c,.cbtn .c{margin-left:auto;font-size:11px;opacity:.75;font-variant-numeric:tabular-nums}
 
+/* 多选：方形复选框 */
+.ck{
+  display:flex;align-items:center;gap:10px;width:100%;min-height:42px;padding:6px 10px;
+  margin-bottom:3px;background:var(--color-card);border:1px solid var(--color-border);
+  border-radius:3px;cursor:pointer;color:var(--color-foreground);font-size:13px;
+  text-align:left;transition:background .2s,border-color .2s,color .2s;
+}
+.ck:hover{background:var(--color-muted);border-color:#cbd5e1}
+.ck .box{
+  width:17px;height:17px;border:1.5px solid #94a3b8;border-radius:3px;flex:none;
+  display:grid;place-items:center;background:#fff;transition:background .2s,border-color .2s;
+}
+.ck .box svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .15s}
+.ck[aria-checked="true"]{background:#eff6ff;border-color:#93c5fd;color:var(--color-accent);font-weight:700}
+.ck[aria-checked="true"] .box{background:var(--color-accent);border-color:var(--color-accent)}
+.ck[aria-checked="true"] .box svg{opacity:1}
+.ck .c{margin-left:auto;font-size:11px;color:var(--color-secondary);font-variant-numeric:tabular-nums}
+.clear{
+  display:block;width:calc(100% - 20px);min-height:30px;margin:5px 10px 0;padding:4px 8px;
+  font-size:11px;color:var(--color-secondary);background:none;
+  border:1px dashed var(--color-border);border-radius:2px;cursor:pointer;transition:.18s;
+}
+.clear:hover{color:var(--color-accent);border-color:var(--color-accent);background:#eff6ff}
+.clear[disabled]{opacity:.45;cursor:default}
+
+/* 单选：圆形单选钮 */
+.rd{
+  display:flex;align-items:center;gap:10px;width:100%;min-height:36px;padding:5px 10px;
+  margin-bottom:1px;background:none;border:1px solid transparent;border-radius:3px;
+  cursor:pointer;color:var(--color-foreground);font-size:12.5px;text-align:left;
+  transition:background .2s,color .2s;
+}
+.rd:hover{background:var(--color-muted)}
+.rd .ring{
+  width:16px;height:16px;border:1.5px solid #94a3b8;border-radius:50%;flex:none;
+  display:grid;place-items:center;background:#fff;transition:border-color .2s;
+}
+.rd .ring::after{
+  content:"";width:8px;height:8px;border-radius:50%;background:var(--color-accent);
+  transform:scale(0);transition:transform .18s;
+}
+.rd[aria-checked="true"]{color:var(--color-accent);font-weight:700}
+.rd[aria-checked="true"] .ring{border-color:var(--color-accent)}
+.rd[aria-checked="true"] .ring::after{transform:scale(1)}
+.rd .dot{width:7px;height:7px;border-radius:50%;flex:none}
+.rd .c{margin-left:auto;font-size:11px;color:var(--color-secondary);font-variant-numeric:tabular-nums}
+
+.filterToggle{display:none}
 .sfoot{margin-top:auto;padding:var(--space-md) var(--space-lg) var(--space-lg);border-top:1px solid var(--color-border);font-size:11.5px;color:var(--color-secondary);line-height:1.65}
 .sfoot a{color:var(--color-accent);text-decoration:none}
 .sfoot a:hover{text-decoration:underline}
@@ -726,7 +779,18 @@ footer.mainfoot a:hover{text-decoration:underline}
   :root{--side:0px}
   .app{display:block}
   .side{position:static;width:100%;height:auto;padding:0}
-  .side .sgroup,.side .sfoot{display:none}
+  .side .sfoot{display:none}
+  .filterToggle{
+    display:flex;align-items:center;justify-content:space-between;
+    width:100%;min-height:44px;padding:9px var(--space-md);
+    background:var(--color-card);border:0;border-bottom:1px solid var(--color-border);
+    cursor:pointer;font-size:13.5px;font-weight:700;color:var(--color-foreground);text-align:left;
+  }
+  .filterToggle .fv{font-size:12px;color:var(--color-accent)}
+  .filterToggle .chev{transition:transform .2s}
+  .filterToggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  #filterPanel{display:none}
+  #filterPanel.open{display:block}
   .nav{display:flex;gap:4px;overflow-x:auto;padding:10px var(--space-md);border-bottom:1px solid var(--color-border)}
   .nav a{white-space:nowrap}
   .brand{padding:var(--space-md)}
@@ -773,13 +837,20 @@ footer.mainfoot a:hover{text-decoration:underline}
     <a href="#method"><span class="bar"></span>口径说明</a>
   </nav>
 
-  <div class="sgroup">
-    <h4>相关性</h4>
-    <div id="tiers"></div>
-  </div>
-  <div class="sgroup">
-    <h4>领域</h4>
-    <div id="cats"></div>
+  <button class="filterToggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterPanel">
+    <span>筛选 · <span class="fv" id="filterSummary">全部 90 条</span></span>
+    <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </button>
+  <div id="filterPanel">
+    <div class="sgroup z-tier">
+      <div class="hd"><h4>相关性</h4><span class="hint">☑ 可多选</span></div>
+      <div id="tiers" role="group" aria-label="相关性，可多选"></div>
+      <button class="clear" id="clearTier" type="button" disabled>清除相关性筛选</button>
+    </div>
+    <div class="sgroup z-cat">
+      <div class="hd"><h4>领域</h4><span class="hint">◉ 单选</span></div>
+      <div id="cats" role="radiogroup" aria-label="领域，单选"></div>
+    </div>
   </div>
 
   <div class="sfoot">
@@ -946,29 +1017,33 @@ SCENES.forEach((sc,i)=>{
 
 /* --- sidebar --- */
 const tiersEl = $("#tiers");
+const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>';
 const mkTier = (label,val,count,color) => {
   const b = document.createElement("button");
-  b.className="tbtn"; b.type="button"; b.setAttribute("aria-pressed","false");
-  if(val) b.dataset.tier = val;
-  b.innerHTML = `<span class="sw" style="background:${color}"></span>${label}<span class="c">${count}</span>`;
+  b.className="ck"; b.type="button"; b.setAttribute("role","checkbox");
+  b.setAttribute("aria-checked","false"); b.dataset.tier = val;
+  b.innerHTML = `<span class="box">${CHECK}</span><span>${label}</span><span class="c">${count}</span>`;
   b.onclick = ()=>{
-    if(!val) state.tiers.clear();
-    else state.tiers.has(val) ? state.tiers.delete(val) : state.tiers.add(val);
+    state.tiers.has(val) ? state.tiers.delete(val) : state.tiers.add(val);
     render();
   };
   return b;
 };
-tiersEl.appendChild(mkTier("全部", "", DATA.length, "#475569"));
 ["S","A","B"].forEach(t=>tiersEl.appendChild(mkTier(TIERS[t].label, t, DATA.filter(x=>x.tier===t).length, TIERS[t].color)));
+$("#clearTier").onclick = ()=>{ state.tiers.clear(); render(); };
 
 const catsEl = $("#cats");
-Object.keys(CATS).forEach(k=>{
+const mkCat = (val,label,count,color) => {
   const b = document.createElement("button");
-  b.className="cbtn"; b.type="button"; b.setAttribute("aria-pressed","false"); b.dataset.cat = k;
-  b.innerHTML = `<span class="dot" style="background:${COLOR[k]}"></span>${CATS[k].name}<span class="c">${DATA.filter(x=>x.cat===k).length}</span>`;
-  b.onclick = ()=>{ state.cat = state.cat===k ? "" : k; render(); };
-  catsEl.appendChild(b);
-});
+  b.className="rd"; b.type="button"; b.setAttribute("role","radio");
+  b.setAttribute("aria-checked","false"); b.dataset.cat = val;
+  const mark = color ? `<span class="dot" style="background:${color}"></span>` : `<span class="dot" style="background:transparent;border:1px solid #94a3b8"></span>`;
+  b.innerHTML = `<span class="ring"></span>${mark}<span>${label}</span><span class="c">${count}</span>`;
+  b.onclick = ()=>{ state.cat = val; render(); };
+  return b;
+};
+catsEl.appendChild(mkCat("", "全部领域", DATA.length, null));
+Object.keys(CATS).forEach(k=>catsEl.appendChild(mkCat(k, CATS[k].name, DATA.filter(x=>x.cat===k).length, COLOR[k])));
 
 $("#legend").innerHTML = ["S","A","B"].map(t=>`
   <div class="tl"><div class="h"><i style="background:${TIERS[t].color}"></i>${t} · ${TIERS[t].label}</div>
@@ -1025,11 +1100,9 @@ function render(){
     return [d.name,d.repo,d.desc,d.fp,d.catname,d.stars,...d.tags].join(" ").toLowerCase().includes(q);
   }).sort(sortList);
 
-  document.querySelectorAll(".tbtn").forEach(b=>{
-    const t=b.dataset.tier;
-    b.setAttribute("aria-pressed", t ? (state.tiers.has(t)?"true":"false") : (state.tiers.size===0?"true":"false"));
-  });
-  document.querySelectorAll(".cbtn").forEach(b=>b.setAttribute("aria-pressed", b.dataset.cat===state.cat?"true":"false"));
+  document.querySelectorAll(".ck").forEach(b=>b.setAttribute("aria-checked", state.tiers.has(b.dataset.tier)?"true":"false"));
+  document.querySelectorAll(".rd").forEach(b=>b.setAttribute("aria-checked", b.dataset.cat===state.cat?"true":"false"));
+  $("#clearTier").disabled = state.tiers.size===0;
 
   $("#grid").innerHTML = list.map(d=>{
     const c = COLOR[d.cat] || "#475569";
@@ -1053,9 +1126,24 @@ function render(){
   }).join("");
   $("#empty").hidden = list.length>0;
   $("#shown").textContent = list.length;
+  updateFilterSummary();
 }
 document.getElementById("build").textContent = BUILD;
 render();
+
+/* mobile filter panel */
+const ft = $("#filterToggle");
+ft.onclick = ()=>{
+  const open = ft.getAttribute("aria-expanded")==="true";
+  ft.setAttribute("aria-expanded", open?"false":"true");
+  $("#filterPanel").classList.toggle("open", !open);
+};
+function updateFilterSummary(){
+  const parts=[];
+  if(state.tiers.size) parts.push(["S","A","B"].filter(t=>state.tiers.has(t)).map(t=>TIERS[t].label).join("+"));
+  if(state.cat) parts.push(CATS[state.cat].name);
+  $("#filterSummary").textContent = parts.length ? parts.join(" · ") : "全部 90 条";
+}
 
 const navLinks = [...document.querySelectorAll("#nav a")];
 const secs = ["top","scenes","list","method"].map(id=>document.getElementById(id));
