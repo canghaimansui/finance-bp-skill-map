@@ -1795,9 +1795,9 @@ document.getElementById("build").textContent = BUILD;
 render();
 
 /* back to top */
-const top = $("#totop");
-addEventListener("scroll", ()=> top.classList.toggle("on", scrollY>700));
-top.onclick = ()=> scrollTo({top:0,behavior:"smooth"});
+const toTop = $("#totop");
+addEventListener("scroll", ()=> toTop.classList.toggle("on", scrollY>700));
+toTop.onclick = ()=> window.scrollTo({top:0,behavior:"smooth"});
 </script>
 </body>
 </html>

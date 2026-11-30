@@ -7,3 +7,6 @@ data/
 *.log
 
 # 构建产物可重新生成，但站点本身要发布，故保留 site/
+
+.render/
+.pnpm-store/
