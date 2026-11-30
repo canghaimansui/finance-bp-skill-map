@@ -1,0 +1,9 @@
+# 本地工具与凭据（不纳入版本管理）
+.tools/
+.ghconfig/
+.pylibs/
+data/
+.DS_Store
+*.log
+
+# 构建产物可重新生成，但站点本身要发布，故保留 site/
