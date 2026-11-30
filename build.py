@@ -747,35 +747,40 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
 .vfy{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:2px;color:#a85c0a;
   background:#fdf3e3;border:1px solid #f0d5b0;cursor:help;line-height:1.65}
 
-/* ---- 突出底色：蓝=能力/工具，绿=财务场景/产出 ---- */
+/* ---- 突出底色：深蓝=能力/工具，鲜明橙=财务场景/产出 ---- */
 mark.hl{background:none;color:inherit;padding:0;border-radius:2px;
   box-decoration-break:clone;-webkit-box-decoration-break:clone;
   transition:background .25s,color .25s,box-shadow .25s;}
-mark.hl-d{background:#e8f0fe;color:#1d4ed8;box-shadow:inset 0 -1px 0 #c7d9fb;}
-mark.hl-f{background:#dcf3e4;color:#166534;box-shadow:inset 0 -1px 0 #b7e1c4;}
-.on .cdesc mark.hl-d,.on .fp mark.hl-f{padding:0 2px}
+mark.hl-d{background:#1e3a8a;color:#fff;box-shadow:0 1px 2px rgba(30,58,138,.25);}
+mark.hl-f{background:#c2410c;color:#fff;box-shadow:0 1px 2px rgba(194,65,12,.25);}
+.on .cdesc mark.hl-d,.on .fp mark.hl-f{padding:0 3px}
 
-/* 侧栏开关 */
-.hlToggle{
-  display:flex;align-items:center;gap:10px;width:calc(100% - 20px);min-height:46px;
-  margin:var(--space-md) 10px 0;padding:8px 11px;
-  background:var(--color-card);border:1px solid var(--color-border);border-radius:3px;
-  cursor:pointer;color:var(--color-foreground);font-size:12.5px;font-weight:700;text-align:left;
-  transition:background .2s,border-color .2s;
+/* 侧栏开关：鲜明橙色 */
+.hlWrap{
+  padding:var(--space-md) var(--space-sm) var(--space-md);
+  background:linear-gradient(135deg,#fff7ed 0%,rgba(255,247,237,0) 75%);
+  border-left:3px solid #ea580c;border-bottom:1px solid var(--color-border);
 }
-.hlToggle:hover{background:var(--color-muted)}
-.hlToggle svg{width:17px;height:17px;flex:none;stroke:var(--color-primary);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.hlToggle .t{margin-left:auto;font-size:11px;font-weight:700;color:var(--color-secondary);
-  border:1px solid var(--color-border);border-radius:2px;padding:1px 6px}
-.hlToggle[aria-pressed="true"]{background:#eff6ff;border-color:#93c5fd;color:var(--color-accent)}
-.hlToggle[aria-pressed="true"] svg{stroke:var(--color-accent)}
-.hlToggle[aria-pressed="true"] .t{color:var(--color-accent);border-color:#93c5fd;background:#fff}
+.hlToggle{
+  display:flex;align-items:center;gap:10px;width:100%;min-height:48px;
+  padding:9px 11px;background:#ea580c;border:1px solid #c2410c;border-radius:3px;
+  cursor:pointer;color:#fff;font-size:13px;font-weight:700;text-align:left;
+  box-shadow:0 2px 6px -2px rgba(234,88,12,.5);
+  transition:background .2s,border-color .2s,box-shadow .2s;
+}
+.hlToggle:hover{background:#c2410c;box-shadow:0 3px 10px -2px rgba(194,65,12,.55)}
+.hlToggle svg{width:18px;height:18px;flex:none;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hlToggle .t{margin-left:auto;font-size:11px;font-weight:700;color:#fff;
+  border:1px solid rgba(255,255,255,.65);border-radius:2px;padding:1px 7px;background:rgba(255,255,255,.15)}
+.hlToggle[aria-pressed="true"]{background:#c2410c;border-color:#9a3412;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 3px 10px -2px rgba(194,65,12,.6)}
+.hlToggle[aria-pressed="true"] .t{background:#fff;color:#c2410c;border-color:#fff}
+.hlNote{margin:8px 2px 0;font-size:11px;color:#9a3412;line-height:1.6}
 .legend{
-  display:none;margin:7px 10px 0;font-size:11px;color:var(--color-secondary);line-height:1.7;
+  display:none;margin:8px 2px 0;font-size:11px;color:var(--color-secondary);line-height:1.75;
 }
 .legend.on{display:block}
-.legend b{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:3px;vertical-align:middle}
-.legend .d{background:#c7d9fb} .legend .f{background:#b7e1c4}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:middle}
+.legend .d{background:#1e3a8a} .legend .f{background:#c2410c}
 .empty{text-align:center;padding:64px 20px;color:var(--color-secondary)}
 .empty b{display:block;font-size:15px;color:var(--color-foreground);margin-bottom:4px}
 
@@ -867,6 +872,18 @@ footer.mainfoot a:hover{text-decoration:underline}
     <a href="#method"><span class="bar"></span>口径说明</a>
   </nav>
 
+  <div class="hlWrap">
+    <button class="hlToggle" id="hlToggle" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4"/><path d="M4 20h4L20 8a2.1 2.1 0 0 0-3-3L5 17v3z"/><path d="M13 7l4 4"/></svg>
+      <span>突出底色</span><span class="t" id="hlState">关</span>
+    </button>
+    <div class="hlNote">开启后给关键词加底色，扫一眼就知道每个 Skill 是干什么的。</div>
+    <div class="legend" id="hlLegend">
+      <div><b class="d"></b>说明 · 能力 / 工具</div>
+      <div><b class="f"></b>用途 · 财务场景 / 产出</div>
+    </div>
+  </div>
+
   <button class="filterToggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterPanel">
     <span>筛选 · <span class="fv" id="filterSummary">全部 90 条</span></span>
     <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -882,12 +899,6 @@ footer.mainfoot a:hover{text-decoration:underline}
       <div id="cats" role="radiogroup" aria-label="领域，单选"></div>
     </div>
   </div>
-
-  <button class="hlToggle" id="hlToggle" type="button" aria-pressed="false">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4"/><path d="M4 20h4L20 8a2.1 2.1 0 0 0-3-3L5 17v3z"/><path d="M13 7l4 4"/></svg>
-    <span>突出底色</span><span class="t" id="hlState">关</span>
-  </button>
-  <div class="legend" id="hlLegend"><div><b class="d"></b>说明 · 能力 / 工具</div><div><b class="f"></b>用途 · 财务场景 / 产出</div></div>
 
   <div class="sfoot">
     <div>数据源：PDF 榜单快照<br>星数为原文口径</div>
