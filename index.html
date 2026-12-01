@@ -265,24 +265,25 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
 }
 .barLabel svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2}
 
-/* 吸顶橙色风格 */
+/* 吸顶淡蓝风格 */
 .toolbar.stuck{
-  background:linear-gradient(100deg,#ea580c 0%,#d94f0a 100%);
-  border-bottom:2px solid #b93d06;
-  box-shadow:0 6px 18px -6px rgba(185,61,6,.55);
+  background:linear-gradient(100deg,#dbeafe 0%,#e8f1ff 100%);
+  border-bottom:2px solid #93c5fd;
+  box-shadow:0 6px 18px -6px rgba(37,99,235,.28);
 }
-.toolbar.stuck .barLabel{display:inline-flex}
+.toolbar.stuck .barLabel{display:inline-flex;
+  background:#fff;color:#1e40af}
 .toolbar.stuck .search input{
-  background:#fff;border-color:#fff;color:#3f4a44;
-  box-shadow:0 2px 6px -2px rgba(120,40,5,.35);
+  background:#fff;border-color:#bfdbfe;color:#1e3a8a;
+  box-shadow:0 2px 6px -2px rgba(30,64,175,.18);
 }
-.toolbar.stuck .search input::placeholder{color:#a86a4a}
-.toolbar.stuck .search input:focus{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.45)}
-.toolbar.stuck .search svg{stroke:#c2410c}
-.toolbar.stuck .sel{background:#fff;border-color:#fff;color:#3f4a44}
-.toolbar.stuck .sel:focus{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.45)}
-.toolbar.stuck .tcount{color:#fff}
-.toolbar.stuck .tcount b{color:#fff}
+.toolbar.stuck .search input::placeholder{color:#7c96c4}
+.toolbar.stuck .search input:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+.toolbar.stuck .search svg{stroke:#1d4ed8}
+.toolbar.stuck .sel{background:#fff;border-color:#bfdbfe;color:#1e3a8a}
+.toolbar.stuck .sel:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+.toolbar.stuck .tcount{color:#1e40af}
+.toolbar.stuck .tcount b{color:#1e3a8a}
 @media (prefers-reduced-motion:reduce){.toolbar{transition:none}}
 .trow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .search{flex:1 1 280px;min-width:200px;position:relative}
