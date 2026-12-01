@@ -715,7 +715,35 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
   padding:var(--space-md) var(--space-3xl);background:rgba(248,250,252,.95);
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
   border-bottom:1px solid var(--color-border);
+  transition:background .28s,border-color .28s,box-shadow .28s;
 }
+/* 搜索标签：平时隐藏，吸顶时出现 */
+.barLabel{
+  display:none;flex:none;align-items:center;gap:5px;padding:5px 10px;
+  background:#fff;color:#c2410c;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.02em;
+  white-space:nowrap;
+}
+.barLabel svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2}
+
+/* 吸顶橙色风格 */
+.toolbar.stuck{
+  background:linear-gradient(100deg,#ea580c 0%,#d94f0a 100%);
+  border-bottom:2px solid #b93d06;
+  box-shadow:0 6px 18px -6px rgba(185,61,6,.55);
+}
+.toolbar.stuck .barLabel{display:inline-flex}
+.toolbar.stuck .search input{
+  background:#fff;border-color:#fff;color:#3f4a44;
+  box-shadow:0 2px 6px -2px rgba(120,40,5,.35);
+}
+.toolbar.stuck .search input::placeholder{color:#a86a4a}
+.toolbar.stuck .search input:focus{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.45)}
+.toolbar.stuck .search svg{stroke:#c2410c}
+.toolbar.stuck .sel{background:#fff;border-color:#fff;color:#3f4a44}
+.toolbar.stuck .sel:focus{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.45)}
+.toolbar.stuck .tcount{color:#fff}
+.toolbar.stuck .tcount b{color:#fff}
+@media (prefers-reduced-motion:reduce){.toolbar{transition:none}}
 .trow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .search{flex:1 1 280px;min-width:200px;position:relative}
 .search input{
@@ -976,6 +1004,7 @@ footer.mainfoot a:hover{text-decoration:underline}
   <section id="list" style="padding-top:34px">
     <div class="toolbar">
       <div class="trow">
+        <span class="barLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>搜索 Skill</span>
         <div class="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
           <input id="q" type="search" placeholder="搜索 Skill 名称、仓库、场景、说明…" autocomplete="off" aria-label="搜索 Skill">
@@ -1288,10 +1317,13 @@ function updateFilterSummary(){
 
 const navLinks = [...document.querySelectorAll("#nav a")];
 const secs = ["top","scenes","list","method"].map(id=>document.getElementById(id));
+const toolbar = document.querySelector(".toolbar");
 const onScroll = ()=>{
   const y = window.scrollY + 140;
   let cur = 0; secs.forEach((s,i)=>{ if(s && s.offsetTop <= y) cur=i; });
   navLinks.forEach((a,i)=>a.classList.toggle("on", i===cur));
+  const top = toolbar.getBoundingClientRect().top;
+  toolbar.classList.toggle("stuck", top >= -2 && top <= 2);
 };
 addEventListener("scroll", onScroll, {passive:true});
 onScroll();
