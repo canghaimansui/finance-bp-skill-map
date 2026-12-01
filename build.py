@@ -628,45 +628,43 @@ button,input,select{font-family:inherit}
 main{flex:1;min-width:0;padding-bottom:var(--space-3xl)}
 
 /* --- hero: documentation style --- */
-/* hero: 浅淡莫兰迪色块 */
+/* hero: 与整页统一的淡蓝灰底色 */
 .hero{
   position:relative;overflow:hidden;
   margin:0;
   padding:var(--space-3xl) var(--space-3xl) var(--space-xl);
-  background:linear-gradient(115deg,#ece9e2 0%,#e8ebe5 45%,#eee8e6 100%);
-  color:#3f4a44;border-bottom:1px solid #d8d4ca;
+  background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%);
+  color:var(--color-foreground);border-bottom:1px solid var(--color-border);
 }
 .hero::after{
-  content:"";position:absolute;right:-110px;top:-150px;width:420px;height:420px;
-  border-radius:50%;background:radial-gradient(circle,rgba(176,163,148,.22) 0%,rgba(176,163,148,0) 70%);
+  content:"";position:absolute;right:-120px;top:-160px;width:440px;height:440px;
+  border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.07) 0%,rgba(37,99,235,0) 70%);
   pointer-events:none;
 }
 .hero>*{position:relative;z-index:1}
 .kicker{
   display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.14em;
-  text-transform:uppercase;color:#6b5f52;font-weight:700;
+  text-transform:uppercase;color:var(--color-accent);font-weight:700;
 }
-.kicker .d{width:7px;height:7px;border-radius:50%;background:#8a7f6d;box-shadow:0 0 0 3px rgba(138,127,109,.15)}
+.kicker .d{width:7px;height:7px;border-radius:50%;background:var(--color-accent);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
 h1{
   font-size:clamp(30px,3.6vw,44px);line-height:1.16;margin:14px 0 0;
-  font-weight:700;letter-spacing:-.025em;max-width:800px;color:#3f4a44;
+  font-weight:700;letter-spacing:-.025em;max-width:800px;color:var(--color-foreground);
 }
-h1 em{font-style:normal;color:#6b5f52}
-.lede{max-width:720px;color:#5d6b63;font-size:15.5px;margin:14px 0 0;line-height:1.65}
-.lede b{color:#3f4a44;font-weight:700}
+h1 em{font-style:normal;color:var(--color-primary)}
+.lede{max-width:720px;color:var(--color-muted-foreground);font-size:15.5px;margin:14px 0 0;line-height:1.65}
+.lede b{color:var(--color-foreground);font-weight:700}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin:var(--space-xl) 0 0}
 .stat{
   flex:1 1 132px;min-width:132px;padding:14px 16px;
-  background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.75);
-  border-radius:var(--r);
+  background:#fff;border:1px solid var(--color-border);
+  border-radius:var(--r);box-shadow:0 1px 2px rgba(30,41,59,.04);
 }
-.stat .v{font-size:30px;font-weight:700;line-height:1.05;letter-spacing:-.03em;color:#3f4a44;font-variant-numeric:tabular-nums}
-.stat .k{font-size:11.5px;color:#6b756e;margin-top:3px}
-.stat.t-s{background:rgba(203,214,204,.55);border-color:rgba(180,197,183,.6)}
-.stat.t-s .v{color:#4a6355}
-.stat.t-a{background:rgba(222,207,193,.55);border-color:rgba(210,190,172,.6)}
-.stat.t-a .v{color:#7d6a55}
-.stat.t-b .v{color:#5d6b63}
+.stat .v{font-size:30px;font-weight:700;line-height:1.05;letter-spacing:-.03em;color:var(--color-foreground);font-variant-numeric:tabular-nums}
+.stat .k{font-size:11.5px;color:var(--color-secondary);margin-top:3px}
+.stat.t-s .v{color:#0f766e}
+.stat.t-a .v{color:#b45309}
+.stat.t-b .v{color:var(--color-secondary)}
 
 /* --- sections --- */
 section{padding:var(--space-2xl) var(--space-3xl) 0}
@@ -717,22 +715,12 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
   border-bottom:1px solid var(--color-border);
   transition:background .28s,border-color .28s,box-shadow .28s;
 }
-/* 搜索标签：平时隐藏，吸顶时出现 */
-.barLabel{
-  display:none;flex:none;align-items:center;gap:5px;padding:5px 10px;
-  background:#fff;color:#c2410c;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.02em;
-  white-space:nowrap;
-}
-.barLabel svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2}
-
 /* 吸顶淡蓝风格 */
 .toolbar.stuck{
   background:linear-gradient(100deg,#dbeafe 0%,#e8f1ff 100%);
   border-bottom:2px solid #93c5fd;
   box-shadow:0 6px 18px -6px rgba(37,99,235,.28);
 }
-.toolbar.stuck .barLabel{display:inline-flex;
-  background:#fff;color:#1e40af}
 .toolbar.stuck .search input{
   background:#fff;border-color:#bfdbfe;color:#1e3a8a;
   box-shadow:0 2px 6px -2px rgba(30,64,175,.18);
@@ -1005,7 +993,6 @@ footer.mainfoot a:hover{text-decoration:underline}
   <section id="list" style="padding-top:34px">
     <div class="toolbar">
       <div class="trow">
-        <span class="barLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>搜索 Skill</span>
         <div class="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
           <input id="q" type="search" placeholder="搜索 Skill 名称、仓库、场景、说明…" autocomplete="off" aria-label="搜索 Skill">
