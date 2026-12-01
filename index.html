@@ -168,7 +168,9 @@ button,input,select{font-family:inherit}
 main{flex:1;min-width:0;padding-bottom:var(--space-3xl)}
 
 /* --- hero: documentation style --- */
-.hero{padding:var(--space-3xl) var(--space-3xl) 0;border-bottom:1px solid var(--color-border);background:var(--color-card)}
+.hero{position:relative;padding:var(--space-3xl) var(--space-3xl) 0;border-bottom:1px solid var(--color-border);background:var(--color-card)}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;
+  background:linear-gradient(90deg,#1e3a8a 0%,#2563eb 55%,#ea580c 100%)}
 .kicker{
   display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.14em;
   text-transform:uppercase;color:var(--color-accent);font-weight:700;
@@ -192,15 +194,24 @@ h1 em{font-style:normal;color:var(--color-primary)}
 
 /* --- sections --- */
 section{padding:var(--space-2xl) var(--space-3xl) 0}
-.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:4px}
+.sec-head{
+  display:flex;align-items:center;gap:12px;margin-bottom:10px;
+  margin-left:calc(var(--space-3xl) * -1);margin-right:calc(var(--space-3xl) * -1);
+  padding:14px var(--space-3xl);
+  border-top:1px solid var(--color-border);border-left:4px solid var(--bandc,var(--color-accent));
+  background:linear-gradient(90deg,var(--bandbg,rgba(37,99,235,.10)) 0%,rgba(248,250,252,.65) 55%,transparent 100%);
+}
+.sec-head.band-scenes{--bandc:#2563eb;--bandbg:rgba(37,99,235,.13)}
+.sec-head.band-list{--bandc:#0f766e;--bandbg:rgba(15,118,110,.13)}
+.sec-head.band-method{--bandc:#cbd5e1;--bandbg:rgba(148,163,184,.07);padding-top:9px;padding-bottom:9px}
 .sec-head h2{font-size:19px;margin:0;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:9px}
-.sec-head h2 .bar{width:3px;height:16px;border-radius:2px;background:var(--color-accent)}
+.sec-head h2 .bar{width:3px;height:16px;border-radius:2px;background:var(--bandc,var(--color-accent))}
 .sec-head .tag{font-size:10.5px;color:var(--color-secondary);letter-spacing:.1em;text-transform:uppercase;font-weight:700}
 .sec-note{color:var(--color-muted-foreground);font-size:13.5px;margin:5px 0 var(--space-lg);max-width:760px}
 
 /* --- directory rows --- */
 .dir{border:1px solid var(--color-border);border-radius:var(--r);overflow:hidden;background:var(--color-card)}
-.drow{display:flex;border-bottom:1px solid var(--color-border);transition:background .2s}
+.drow{display:flex;border-bottom:1px solid var(--color-border);border-left:3px solid var(--c);transition:background .2s}
 .drow:last-child{border-bottom:0}
 .drow:hover{background:#fbfdff}
 .drow .lbl{
@@ -250,10 +261,12 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
 /* --- cards --- */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-top:var(--space-lg)}
 .card{
+  position:relative;overflow:hidden;
   background:var(--color-card);border:1px solid var(--color-border);border-radius:var(--r);
   box-shadow:var(--shadow);padding:15px 16px 13px;display:flex;flex-direction:column;
   transition:box-shadow .22s,border-color .22s,transform .22s;
 }
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--cat,#cbd5e1)}
 .card:hover{border-color:#cbd5e1;box-shadow:0 2px 4px rgba(30,41,59,.06),0 10px 24px -12px rgba(30,41,59,.25);transform:translateY(-1px)}
 .card.flash{animation:flash 1.6s ease}
 @keyframes flash{
@@ -329,20 +342,24 @@ mark.hl-f{background:#c2410c;color:#fff;box-shadow:0 1px 2px rgba(194,65,12,.25)
 .empty{text-align:center;padding:64px 20px;color:var(--color-secondary)}
 .empty b{display:block;font-size:15px;color:var(--color-foreground);margin-bottom:4px}
 
-/* --- method --- */
-.method{background:var(--color-card);border:1px solid var(--color-border);border-radius:var(--r);padding:var(--space-lg) var(--space-xl);margin-top:var(--space-lg)}
-.method h3{margin:0 0 4px;font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:9px}
-.method h3 .no{width:20px;height:20px;border-radius:2px;background:var(--color-primary);color:#fff;font-size:11px;display:grid;place-items:center;flex:none}
-.method h3:not(:first-child){margin-top:var(--space-lg)}
-.method p{margin:6px 0 0;font-size:13.5px;color:var(--color-muted-foreground);line-height:1.7}
-.method ul{margin:7px 0 0;padding-left:18px;font-size:13.5px;color:var(--color-muted-foreground);line-height:1.75}
-.method li{margin:4px 0}
-.method code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--color-muted);padding:1px 5px;border-radius:2px;color:var(--color-foreground)}
-.tlegend{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.tl{flex:1 1 200px;border:1px solid var(--color-border);border-radius:var(--r);padding:11px 13px;background:var(--color-background)}
-.tl .h{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700}
-.tl .h i{width:9px;height:9px;border-radius:2px;display:block;flex:none}
-.tl p{font-size:11.5px;color:var(--color-secondary);margin:3px 0 0;line-height:1.55}
+/* --- method：次要信息，刻意弱化 --- */
+section.quiet .sec-note{font-size:11px;color:#64748b;margin-top:2px}
+.sec-head.band-method h2{font-size:14px;color:var(--color-secondary);font-weight:700}
+.method{background:transparent;border:1px dashed var(--color-border);border-radius:var(--r);
+  padding:var(--space-md) var(--space-lg);margin-top:var(--space-md)}
+.method h3{margin:0 0 3px;font-size:11.5px;font-weight:700;color:var(--color-secondary);display:flex;align-items:center;gap:7px}
+.method h3 .no{width:17px;height:17px;border-radius:2px;background:#cbd5e1;color:#fff;font-size:9px;display:grid;place-items:center;flex:none}
+.method h3:not(:first-child){margin-top:var(--space-md)}
+.method p{margin:4px 0 0;font-size:11px;color:#64748b;line-height:1.6}
+.method ul{margin:5px 0 0;padding-left:16px;font-size:11px;color:#64748b;line-height:1.6}
+.method li{margin:2px 0}
+.method code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;background:#f1f5f9;padding:1px 4px;border-radius:2px;color:var(--color-secondary)}
+.method a{color:var(--color-secondary)!important}
+.tlegend{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tl{flex:1 1 200px;border:1px solid var(--color-border);border-radius:var(--r);padding:8px 10px;background:transparent}
+.tl .h{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:var(--color-secondary)}
+.tl .h i{width:8px;height:8px;border-radius:2px;display:block;flex:none}
+.tl p{font-size:10px;color:#64748b;margin:2px 0 0;line-height:1.5}
 
 footer.mainfoot{margin:var(--space-2xl) var(--space-3xl) 0;padding-top:18px;border-top:1px solid var(--color-border);
   color:var(--color-secondary);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
@@ -375,6 +392,8 @@ footer.mainfoot a:hover{text-decoration:underline}
   .nav a{white-space:nowrap}
   .brand{padding:var(--space-md)}
   .hero,section{padding-left:var(--space-lg);padding-right:var(--space-lg)}
+  .sec-head{margin-left:calc(var(--space-lg) * -1);margin-right:calc(var(--space-lg) * -1);
+    padding-left:var(--space-lg);padding-right:var(--space-lg)}
   .toolbar{margin:0 calc(var(--space-lg) * -1);padding:var(--space-md) var(--space-lg)}
   footer.mainfoot{margin-left:var(--space-lg);margin-right:var(--space-lg)}
   .drow{flex-direction:column}
@@ -471,7 +490,7 @@ footer.mainfoot a:hover{text-decoration:underline}
   </header>
 
   <section id="scenes">
-    <div class="sec-head"><h2><span class="bar"></span>财务BP 场景索引</h2><span class="tag">Scene → Skill</span></div>
+    <div class="sec-head band-scenes"><h2><span class="bar"></span>财务BP 场景索引</h2><span class="tag">Scene → Skill</span></div>
     <p class="sec-note">不按 GitHub 的领域分类看，而按财务BP 一年里真正要交的东西看。点击任一 Skill，下方目录会定位到对应卡片。</p>
     <div class="dir" id="dirbox"></div>
   </section>
@@ -492,14 +511,14 @@ footer.mainfoot a:hover{text-decoration:underline}
         <span class="tcount"><b id="shown">90</b> / 90 条</span>
       </div>
     </div>
-    <div class="sec-head" style="margin-top:18px"><h2><span class="bar"></span>Skill 目录</h2></div>
+    <div class="sec-head band-list" style="margin-top:18px"><h2><span class="bar"></span>Skill 目录</h2></div>
     <p class="sec-note">“财务BP 用途”栏为本文档的判断，不是原仓库的官方描述。</p>
     <div class="grid" id="grid"></div>
     <div class="empty" id="empty" hidden><b>没有匹配的结果</b>换个关键词，或放宽筛选条件。</div>
   </section>
 
-  <section id="method">
-    <div class="sec-head"><h2><span class="bar"></span>筛选口径与使用建议</h2></div>
+  <section id="method" class="quiet">
+    <div class="sec-head band-method"><h2><span class="bar"></span>筛选口径与使用建议（次要信息）</h2></div>
     <p class="sec-note">说明这份清单怎么来的，以及哪些值得先动手。</p>
     <div class="method">
       <h3><span class="no">A</span>分级标准</h3>
@@ -2333,7 +2352,7 @@ function render(){
   $("#grid").innerHTML = list.map(d=>{
     const c = COLOR[d.cat] || "#475569";
     return `
-    <article class="card" data-name="${esc(d.name)}">
+    <article class="card" style="--cat:${c}" data-name="${esc(d.name)}">
       <div class="ctop">
         <span class="cid">${d.cat}-${String(d.id).padStart(2,"0")}</span>
         <h3 class="cname"><a href="${d.url}" target="_blank" rel="noopener noreferrer">${esc(d.name)}
