@@ -732,6 +732,8 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
 .toolbar.stuck .sel:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.18)}
 .toolbar.stuck .tcount{color:#1e40af}
 .toolbar.stuck .tcount b{color:#1e3a8a}
+.toolbar.stuck .hlBarBtn{background:#fff;border-color:#2563eb;color:#1d4ed8}
+.toolbar.stuck .hlBarBtn[aria-pressed="true"]{background:#2563eb;border-color:#1d4ed8;color:#fff}
 @media (prefers-reduced-motion:reduce){.toolbar{transition:none}}
 .trow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .search{flex:1 1 280px;min-width:200px;position:relative}
@@ -750,6 +752,17 @@ section{padding:var(--space-2xl) var(--space-3xl) 0}
 .sel:focus{border-color:var(--color-accent);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
 .tcount{font-size:12.5px;color:var(--color-secondary);margin-left:auto;white-space:nowrap}
 .tcount b{color:var(--color-foreground);font-variant-numeric:tabular-nums}
+
+/* 顶栏关键词突出按钮：默认隐藏（桌面用侧栏），手机端显示 */
+.hlBarBtn{
+  display:none;align-items:center;gap:6px;min-height:44px;padding:8px 12px;
+  background:#fff;border:1px solid #ea580c;border-radius:var(--r);
+  color:#c2410c;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.hlBarBtn svg{width:15px;height:15px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hlBarBtn[aria-pressed="true"]{background:#ea580c;border-color:#c2410c;color:#fff}
+.hlBarBtn:focus-visible{outline:3px solid var(--color-ring);outline-offset:2px}
 
 /* --- cards --- */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:9px;margin-top:var(--space-md)}
@@ -890,6 +903,8 @@ footer.mainfoot a:hover{text-decoration:underline}
   .sec-head{margin-left:calc(var(--space-lg) * -1);margin-right:calc(var(--space-lg) * -1);
     padding-left:var(--space-lg);padding-right:var(--space-lg)}
   .toolbar{margin:0 calc(var(--space-lg) * -1);padding:var(--space-md) var(--space-lg)}
+  .hlBarBtn{display:inline-flex}
+  .tcount{margin-left:0}
   footer.mainfoot{margin-left:var(--space-lg);margin-right:var(--space-lg)}
   .drow{flex-direction:column}
   .drow .lbl{flex:none;border-right:0;border-bottom:1px solid var(--color-border);padding:10px 14px}
@@ -1003,6 +1018,10 @@ footer.mainfoot a:hover{text-decoration:underline}
           <option value="cat">按领域排序</option>
           <option value="name">按名称排序</option>
         </select>
+        <button class="hlBarBtn" id="hlBarBtn" type="button" aria-pressed="false" aria-label="关键词突出">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4"/><path d="M4 20h4L20 8a2.1 2.1 0 0 0-3-3L5 17v3z"/><path d="M13 7l4 4"/></svg>
+          关键词突出
+        </button>
         <span class="tcount"><b id="shown">90</b> / 90 条</span>
       </div>
     </div>
@@ -1278,16 +1297,18 @@ function render(){
 document.getElementById("build").textContent = BUILD;
 render();
 
-/* 突出底色开关 */
-$("#hlToggle").onclick = ()=>{
-  state.hl = !state.hl;
-  const btn = $("#hlToggle");
-  btn.setAttribute("aria-pressed", state.hl?"true":"false");
-  $("#hlState").textContent = state.hl?"底色 - 开启":"底色 - 关闭";
-  $("#hlLegend").classList.toggle("on", state.hl);
-  document.body.classList.toggle("on", state.hl);
+/* 突出底色开关（侧栏 + 顶栏两个入口同步） */
+function setHighlight(on){
+  state.hl = on;
+  $("#hlToggle").setAttribute("aria-pressed", on?"true":"false");
+  $("#hlBarBtn").setAttribute("aria-pressed", on?"true":"false");
+  $("#hlState").textContent = on?"底色 - 开启":"底色 - 关闭";
+  $("#hlLegend").classList.toggle("on", on);
+  document.body.classList.toggle("on", on);
   render();
-};
+}
+$("#hlToggle").onclick = ()=> setHighlight(!state.hl);
+$("#hlBarBtn").onclick = ()=> setHighlight(!state.hl);
 
 /* mobile filter panel */
 const ft = $("#filterToggle");
